@@ -43,7 +43,10 @@ async def google_login(request: Request):
     """
     Redirect the user to Google's login page.
     """
-    redirect_uri = request.url_for("google_callback")
+    settings = get_settings()
+    redirect_uri = settings.GOOGLE_REDIRECT_URI or str(
+        request.url_for("google_callback")
+    )
 
     try:
         return await oauth.google.authorize_redirect(
