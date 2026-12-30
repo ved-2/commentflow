@@ -183,3 +183,53 @@ async def test_orchestrator_routes_questions_to_rag(monkeypatch):
     assert result.route == "rag"
     assert result.answer.is_abstained is False
     assert result.requires_human_approval is False
+
+
+@pytest.mark.asyncio
+async def test_orchestrator_holds_partial_rag_answer_for_human_approval(monkeypatch):
+    async def fake_classify(*args, **kwargs):
+        return orchestrator.CommentClassification(
+            intent="technical_question",
+            sentiment="neutral",
+            confidence=0.9,
+            route="rag",
+            requires_human_approval=False,
+        )
+
+    async def fake_rag(*args, **kwargs):
+        return GroundedAnswerData(
+            answer="We use Clerk and Supabase. I'll follow up on RBI AA integration.",
+            generation_status="partial",
+            is_abstained=False,
+            abstention_reason=(
+                "Partial draft — please reply manually on the missing point(s): "
+                "RBI Account Aggregator integration."
+            ),
+            citations=[],
+            evidence_chunk_ids=[],
+            model="gemini-3.5-flash-lite",
+            evidence_assessment=EvidenceAssessmentData(
+                is_sufficient=False,
+                confidence_score=0.45,
+                reason="Missing RBI Account Aggregator integration.",
+                evidence_chunk_ids=[],
+                missing_information=["RBI Account Aggregator integration"],
+                contradictions=[],
+                assessment_method="gemini_structured_json",
+                assessment_status="completed",
+            ),
+        )
+
+    monkeypatch.setattr(orchestrator, "classify_comment_intent", fake_classify)
+    monkeypatch.setattr(orchestrator, "generate_comment_reply", fake_rag)
+
+    result = await orchestrator.orchestrate_comment_reply(
+        db=None,
+        workspace_id=uuid.uuid4(),
+        video=_fake_video(),
+        comment_text="What framework is used for account management and RBI AA?",
+    )
+    assert result.answer.generation_status == "partial"
+    assert result.answer.is_abstained is False
+    assert result.requires_human_approval is True
+    assert "partial_evidence" in result.guardrail_flags

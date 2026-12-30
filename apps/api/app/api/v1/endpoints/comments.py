@@ -86,12 +86,17 @@ async def generate_reply_draft(
 
     status = "abstained" if answer.is_abstained else "draft"
     generated_text = answer.answer or ""
+    error_message = (
+        answer.abstention_reason
+        if answer.is_abstained or answer.generation_status == "partial"
+        else None
+    )
     if existing is None:
         reply = ReplyLog(
             workspace_id=workspace_id, comment_id=comment.id, video_id=video.id,
             idempotency_key=str(comment.id), reply_text=generated_text,
             generated_text=generated_text, status=status,
-            error_message=answer.abstention_reason if answer.is_abstained else None,
+            error_message=error_message,
         )
         db.add(reply)
     else:
@@ -100,7 +105,7 @@ async def generate_reply_draft(
         reply.reply_text = generated_text
         reply.generated_text = generated_text
         reply.approved_text = None
-        reply.error_message = answer.abstention_reason if answer.is_abstained else None
+        reply.error_message = error_message
         reply.status = status
     await db.commit()
     await db.refresh(reply)

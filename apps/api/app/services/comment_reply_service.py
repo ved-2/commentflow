@@ -247,7 +247,11 @@ async def generate_comment_reply(
         for item in sources
     }
     answer = await generate_grounded_answer(
-        query, expanded, assessment, source_metadata_by_id=metadata,
+        query,
+        expanded,
+        assessment,
+        source_metadata_by_id=metadata,
+        allow_partial=True,
     )
     return GroundedAnswerData(
         answer=answer.answer, generation_status=answer.generation_status,

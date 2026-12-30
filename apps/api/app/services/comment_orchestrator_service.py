@@ -390,6 +390,10 @@ async def orchestrate_comment_reply(
     guardrail_flags: list[str] = []
     requires_approval = classification.requires_human_approval
 
+    if answer_data.generation_status == "partial":
+        requires_approval = True
+        guardrail_flags.append("partial_evidence")
+
     if not answer_data.is_abstained and answer_data.answer:
         output_check = check_output_guardrails(answer_data.answer)
         guardrail_flags.extend(output_check.flags)

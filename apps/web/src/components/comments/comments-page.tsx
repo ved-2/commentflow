@@ -449,6 +449,11 @@ function CommentCard({
               </div>
             ) : (
               <div className="space-y-2.5">
+                {reply.error_message && (
+                  <p className="rounded-lg border border-amber-200 bg-amber-50/70 px-3 py-2 text-xs leading-relaxed text-amber-800 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-300">
+                    {reply.error_message}
+                  </p>
+                )}
                 <label className="block text-xs font-medium text-zinc-500 dark:text-zinc-400">
                   Review and edit reply
                 </label>

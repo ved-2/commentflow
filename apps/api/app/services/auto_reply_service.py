@@ -85,7 +85,9 @@ async def process_comment_for_auto_reply(
         and _has_publish_scope(credential)
     )
     if not should_auto_publish:
-        if orchestrated.requires_human_approval:
+        if answer.generation_status == "partial" and answer.abstention_reason:
+            reason = answer.abstention_reason
+        elif orchestrated.requires_human_approval:
             extra = (
                 f" guardrails={','.join(orchestrated.guardrail_flags)}"
                 if orchestrated.guardrail_flags

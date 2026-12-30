@@ -223,3 +223,87 @@ async def test_neighbor_context_is_available_but_citation_must_be_assessed():
     )
     assert result.generation_status == "failed"
     assert "approved by the assessment" in (result.abstention_reason or "")
+
+
+@pytest.mark.asyncio
+async def test_partial_answer_generated_when_allowed_and_evidence_exists():
+    context = [make_context()]
+    assessment = EvidenceAssessmentResult(
+        is_sufficient=False,
+        confidence_score=0.45,
+        reason="Mentions Clerk and Supabase but not RBI Account Aggregator.",
+        evidence_chunk_ids=[context[0].chunk.id],
+        missing_information=["RBI Account Aggregator integration"],
+        contradictions=[],
+        assessment_method="gemini_structured_json",
+        assessment_status="completed",
+    )
+    client = FakeClient(
+        FakeResponse(
+            json.dumps(
+                {
+                    "answer": (
+                        "For auth and backend we use Clerk and Supabase. "
+                        "I'll follow up manually on RBI Account Aggregator integration."
+                    ),
+                    "citations": [{"chunk_id": str(context[0].chunk.id)}],
+                }
+            )
+        )
+    )
+
+    result = await generation.generate_grounded_answer(
+        "What framework is used for account management and RBI AA integration?",
+        context,
+        assessment,
+        client=client,
+        allow_partial=True,
+    )
+
+    assert result.generation_status == "partial"
+    assert result.is_abstained is False
+    assert result.answer is not None and "Clerk and Supabase" in result.answer
+    assert "RBI Account Aggregator integration" in (result.abstention_reason or "")
+    assert "manually" in (result.abstention_reason or "").lower()
+    assert len(result.citations) == 1
+    assert "PARTIAL EVIDENCE MODE" in client.models.calls[0]["contents"]
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    "status,evidence_ids_fn",
+    [
+        ("failed", lambda c: [c[0].chunk.id]),
+        ("disabled", lambda c: [c[0].chunk.id]),
+        ("completed", lambda c: []),
+    ],
+)
+async def test_partial_mode_still_abstains_without_valid_partial_evidence(
+    status,
+    evidence_ids_fn,
+):
+    context = [make_context()]
+    assessment = EvidenceAssessmentResult(
+        is_sufficient=False,
+        confidence_score=0.4,
+        reason="Insufficient evidence.",
+        evidence_chunk_ids=evidence_ids_fn(context),
+        missing_information=["Everything"],
+        contradictions=[],
+        assessment_method="gemini_structured_json",
+        assessment_status=status,
+    )
+    client = FakeClient(error=AssertionError("LLM must not be called"))
+
+    result = await generation.generate_grounded_answer(
+        "Question",
+        context,
+        assessment,
+        client=client,
+        allow_partial=True,
+    )
+
+    assert result.generation_status == "abstained"
+    assert result.is_abstained is True
+    assert result.answer is None
+    assert client.models.calls == []
