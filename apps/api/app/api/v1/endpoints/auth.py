@@ -31,6 +31,12 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
 logger = logging.getLogger(__name__)
 
 
+def _refresh_cookie_policy(settings) -> tuple[bool, str]:
+    if settings.FRONTEND_URL.startswith("https://"):
+        return True, "none"
+    return not settings.DEBUG, "lax"
+
+
 class CurrentUserResponse(BaseModel):
     id: str
     email: str
@@ -144,12 +150,13 @@ async def google_callback(
         status_code=303,
     )
 
+    cookie_secure, cookie_samesite = _refresh_cookie_policy(settings)
     redirect_response.set_cookie(
         key="refresh_token",
         value=refresh_token,
         httponly=True,
-        secure=not settings.DEBUG,
-        samesite="lax",
+        secure=cookie_secure,
+        samesite=cookie_samesite,
         max_age=settings.REFRESH_TOKEN_EXPIRE_DAYS * 24 * 60 * 60,
         path="/api/v1/auth",
     )
@@ -202,8 +209,13 @@ async def refresh_session(
         # Commit first so reuse detection revocation is persisted.
         await db.commit()
 
+        err_settings = get_settings()
+        cookie_secure, cookie_samesite = _refresh_cookie_policy(err_settings)
         response.delete_cookie(
             key="refresh_token",
+            httponly=True,
+            secure=cookie_secure,
+            samesite=cookie_samesite,
             path="/api/v1/auth",
         )
 
@@ -215,13 +227,14 @@ async def refresh_session(
     access_token = create_access_token(user.id)
 
     settings = get_settings()
+    cookie_secure, cookie_samesite = _refresh_cookie_policy(settings)
 
     response.set_cookie(
         key="refresh_token",
         value=new_refresh_token,
         httponly=True,
-        secure=not settings.DEBUG,
-        samesite="lax",
+        secure=cookie_secure,
+        samesite=cookie_samesite,
         max_age=settings.REFRESH_TOKEN_EXPIRE_DAYS * 24 * 60 * 60,
         path="/api/v1/auth",
     )
@@ -245,11 +258,12 @@ async def logout(
         await revoke_refresh_token(db, raw_token)
         await db.commit()
 
+    cookie_secure, cookie_samesite = _refresh_cookie_policy(get_settings())
     response.delete_cookie(
         key="refresh_token",
         httponly=True,
-        secure=not get_settings().DEBUG,
-        samesite="lax",
+        secure=cookie_secure,
+        samesite=cookie_samesite,
         path="/api/v1/auth",
     )
 
