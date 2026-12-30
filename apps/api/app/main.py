@@ -57,11 +57,12 @@ settings = get_settings()
 if not settings.SESSION_SECRET_KEY:
     raise RuntimeError("SESSION_SECRET_KEY is not configured")
 
+is_cross_site_https = settings.FRONTEND_URL.startswith("https://")
 app.add_middleware(
     SessionMiddleware,
     secret_key=settings.SESSION_SECRET_KEY,
-    same_site="lax",
-    https_only=not settings.DEBUG,
+    same_site="none" if is_cross_site_https else "lax",
+    https_only=True if is_cross_site_https else not settings.DEBUG,
     max_age=600,
 )
 
