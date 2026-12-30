@@ -232,21 +232,31 @@ async def assess_evidence(
 
     try:
         supplied_ids = {_context_id(item) for item in context}
-        assessment_client = client or _create_assessment_client()
+        prompt = _build_prompt(query, context)
+        if client is not None:
+            def call_api():
+                from google.genai import types
 
-        def call_api():
-            from google.genai import types
+                return client.models.generate_content(
+                    model=settings.EVIDENCE_ASSESSMENT_MODEL,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0,
+                    ),
+                )
 
-            return assessment_client.models.generate_content(
-                model=settings.EVIDENCE_ASSESSMENT_MODEL,
-                contents=_build_prompt(query, context),
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0,
-                ),
+            response = await asyncio.to_thread(call_api)
+        else:
+            from app.services.llm_gateway import generate_with_fallback
+
+            response = await generate_with_fallback(
+                prompt,
+                gemini_model=settings.EVIDENCE_ASSESSMENT_MODEL,
+                temperature=0.0,
+                json_mode=True,
+                gemini_client_factory=_create_assessment_client,
             )
-
-        response = await asyncio.to_thread(call_api)
         assessment = _parse_assessment(response, supplied_ids)
         if assessment.confidence_score < settings.EVIDENCE_CONFIDENCE_THRESHOLD:
             assessment.is_sufficient = False

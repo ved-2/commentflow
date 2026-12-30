@@ -38,6 +38,11 @@ class Settings(BaseSettings):
         "https://www.googleapis.com/auth/youtube.force-ssl"
     )
     GOOGLE_API_KEY: str = ""
+    GOOGLE_API_KEY_2: str = ""
+    GROQ_API_KEY: str = ""
+    GROQ_API_KEY_2: str = ""
+    GROQ_MODEL: str = "llama-3.3-70b-versatile"
+    GROQ_FALLBACK_MODEL: str = "llama-3.1-8b-instant"
 
     # Hybrid search reranking. Disabled by default because reranking makes a
     # paid Gemini request for each search.

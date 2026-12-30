@@ -272,22 +272,34 @@ async def generate_grounded_answer(
 
     metadata = source_metadata_by_id or {}
     context_by_id = {uuid.UUID(str(item.chunk.id)): item for item in context}
+    prompt = _build_prompt(query, context, assessment, metadata)
+    model_used = settings.ANSWER_GENERATION_MODEL
     try:
-        answer_client = client or _create_answer_client()
+        if client is not None:
+            def call_api():
+                from google.genai import types
 
-        def call_api():
-            from google.genai import types
+                return client.models.generate_content(
+                    model=settings.ANSWER_GENERATION_MODEL,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.2,
+                    ),
+                )
 
-            return answer_client.models.generate_content(
-                model=settings.ANSWER_GENERATION_MODEL,
-                contents=_build_prompt(query, context, assessment, metadata),
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.2,
-                ),
+            response = await asyncio.to_thread(call_api)
+        else:
+            from app.services.llm_gateway import generate_with_fallback
+
+            response = await generate_with_fallback(
+                prompt,
+                gemini_model=settings.ANSWER_GENERATION_MODEL,
+                temperature=0.2,
+                json_mode=True,
+                gemini_client_factory=_create_answer_client,
             )
-
-        response = await asyncio.to_thread(call_api)
+            model_used = f"{response.provider}/{response.model}"
         answer, citations = _parse_generation(
             response,
             context_by_id,
@@ -301,7 +313,7 @@ async def generate_grounded_answer(
             abstention_reason=None,
             citations=citations,
             evidence_chunk_ids=list(assessment.evidence_chunk_ids),
-            model=settings.ANSWER_GENERATION_MODEL,
+            model=model_used,
         )
     except AnswerGenerationError as exc:
         logger.warning("Answer generation validation failed: %s", exc)
