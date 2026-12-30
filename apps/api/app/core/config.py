@@ -41,8 +41,8 @@ class Settings(BaseSettings):
     GOOGLE_API_KEY_2: str = ""
     GROQ_API_KEY: str = ""
     GROQ_API_KEY_2: str = ""
-    GROQ_MODEL: str = "llama-3.3-70b-versatile"
-    GROQ_FALLBACK_MODEL: str = "llama-3.1-8b-instant"
+    GROQ_MODEL: str = "openai/gpt-oss-120b"
+    GROQ_FALLBACK_MODEL: str = "openai/gpt-oss-20b"
 
     # Hybrid search reranking. Disabled by default because reranking makes a
     # paid Gemini request for each search.
