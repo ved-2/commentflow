@@ -129,11 +129,12 @@ async def prepare_commented_videos(
     """Prepare every video that has comments, returning per-video outcomes."""
     outcomes = []
     for video in videos:
+        video_id_str = str(video.id)
         try:
             source = await prepare_video_transcript(db, workspace_id, video)
-            outcomes.append({"video_id": str(video.id), "source_id": str(source.id), "status": "ready"})
+            outcomes.append({"video_id": video_id_str, "source_id": str(source.id), "status": "ready"})
         except TranscriptPreparationError as exc:
-            outcomes.append({"video_id": str(video.id), "status": "failed", "error": str(exc)})
+            outcomes.append({"video_id": video_id_str, "status": "failed", "error": str(exc)})
     return outcomes
 
 
@@ -142,6 +143,8 @@ async def generate_comment_reply(
 ) -> GroundedAnswerData:
     """Run the same grounded RAG pipeline used by /knowledge/answer."""
     settings = get_settings()
+    video_id = video.id
+    video_title = video.title
 
     # Greetings are social, non-factual interactions and do not require a
     # transcript lookup. Keep this deterministic so a missing transcript does
@@ -175,7 +178,7 @@ async def generate_comment_reply(
         transcript_error = str(exc)
         logger.info(
             "Transcript unavailable for video %s; checking other video knowledge sources: %s",
-            video.id,
+            video_id,
             transcript_error,
         )
 
@@ -184,7 +187,7 @@ async def generate_comment_reply(
             await db.execute(
                 select(KnowledgeSource).where(
                     KnowledgeSource.workspace_id == workspace_id,
-                    KnowledgeSource.video_id == video.id,
+                    KnowledgeSource.video_id == video_id,
                     KnowledgeSource.scope == "video",
                     KnowledgeSource.status == "ready",
                 )
@@ -238,8 +241,8 @@ async def generate_comment_reply(
             "source_type": item.source_type,
             "language": item.language,
             "source_url": item.source_url,
-            "video_id": video.id,
-            "video_title": video.title,
+            "video_id": video_id,
+            "video_title": video_title,
         }
         for item in sources
     }
