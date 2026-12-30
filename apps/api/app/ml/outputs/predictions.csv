@@ -1,0 +1,501 @@
+comment_id,comment_text,intent,language,predicted_intent,model_score,top_3_predictions
+YT_0001,Underrated channel! You deserve way more subscribers for this quality.,appreciation,English,other,0.3711972236633301,other: 0.371 | feedback: 0.221 | spam: 0.121
+YT_0002,bahut sahi samjhaya bhai,appreciation,Hinglish,appreciation,0.34006381034851074,appreciation: 0.340 | feedback: 0.235 | question: 0.177
+YT_0003,"link expire ho gya h bro, naya drive link share krdo",resource_request,Hinglish,feedback,0.2584042549133301,feedback: 0.258 | resource_request: 0.191 | appreciation: 0.173
+YT_0004,"Cursor highlight use karo recording mein, pata nahi chalta kahan click ho raha hai.",feedback,Hinglish,feedback,0.25921064615249634,feedback: 0.259 | appreciation: 0.184 | resource_request: 0.179
+YT_0005,वीडियो की क्वालिटी 1080p में अपलोड किया करें।,feedback,Hindi,feedback,0.38836774230003357,feedback: 0.388 | appreciation: 0.225 | question: 0.150
+YT_0006,"100% working promo code on my channel, go claim before it expires!",spam,English,appreciation,0.3022858202457428,appreciation: 0.302 | feedback: 0.251 | question: 0.181
+YT_0007,कमेंट पढ़ने कौन आया है?,other,Hindi,question,0.2904146909713745,question: 0.290 | appreciation: 0.198 | other: 0.186
+YT_0008,fix ur mic bro,feedback,English,feedback,0.21256083250045776,feedback: 0.213 | question: 0.192 | other: 0.181
+YT_0009,Docker compose file aur .env example share kar do bhai.,resource_request,Hinglish,appreciation,0.2741446793079376,appreciation: 0.274 | feedback: 0.262 | resource_request: 0.193
+YT_0010,माइक ठीक करो भाई आवाज़ फट रही है।,feedback,Hindi,feedback,0.23940806090831757,feedback: 0.239 | other: 0.226 | question: 0.156
+YT_0011,नोटिफिकेशन आते ही तुरंत आ गया।,other,Hindi,feedback,0.20990769565105438,feedback: 0.210 | appreciation: 0.194 | resource_request: 0.188
+YT_0012,Can you drop the link to that VS Code extension you used?,resource_request,English,question,0.27364906668663025,question: 0.274 | resource_request: 0.174 | feedback: 0.173
+YT_0013,04:45 pe piche jo poster laga hai wo mast hai.,other,Hinglish,feedback,0.24562808871269226,feedback: 0.246 | question: 0.215 | appreciation: 0.178
+YT_0014,Skipping the most important config file was definitely a bold teaching choice.,feedback,English,other,0.2854751944541931,other: 0.285 | feedback: 0.203 | appreciation: 0.154
+YT_0015,Hot singles in your area—click my profile link!,spam,English,appreciation,0.3425866663455963,appreciation: 0.343 | feedback: 0.187 | question: 0.182
+YT_0016,Chai aur coding—best combination!,other,Hinglish,appreciation,0.4128568172454834,appreciation: 0.413 | feedback: 0.199 | question: 0.153
+YT_0017,Instagram followers ₹99 mein 10k—abhi order karein!,spam,Hinglish,appreciation,0.3128434121608734,appreciation: 0.313 | feedback: 0.185 | resource_request: 0.180
+YT_0018,"Best dev content on the internet right now, keep it up!",appreciation,English,appreciation,0.5341007113456726,appreciation: 0.534 | feedback: 0.184 | question: 0.110
+YT_0019,how much RAM do i need to run this localy without crashing?,question,English,question,0.37959542870521545,question: 0.380 | feedback: 0.205 | resource_request: 0.180
+YT_0020,I've been stuck on pgvector indexing for three days and this solved it in 10 minutes.,appreciation,English,feedback,0.27234527468681335,feedback: 0.272 | appreciation: 0.244 | question: 0.200
+YT_0021,क्या हम इसे बिना क्रेडिट कार्ड के फ्री टियर पर डिप्लॉय कर सकते हैं?,question,Hindi,question,0.3668290972709656,question: 0.367 | feedback: 0.245 | appreciation: 0.130
+YT_0022,Here before this blows up!,other,English,other,0.2284020036458969,other: 0.228 | feedback: 0.219 | spam: 0.171
+YT_0023,Earn money online without investment—check my pinned video.,spam,Hinglish,feedback,0.30929672718048096,feedback: 0.309 | appreciation: 0.198 | question: 0.191
+YT_0024,ye dataset kaha se liya aapne training ke liye?,question,Hinglish,question,0.4353799819946289,question: 0.435 | feedback: 0.219 | appreciation: 0.175
+YT_0025,Agar user ne sarcasm mein comment kiya toh model kaise samjhega?,question,Hinglish,other,0.3170764148235321,other: 0.317 | question: 0.241 | feedback: 0.216
+YT_0026,अरे वाह!,other,Hindi,appreciation,0.430620014667511,appreciation: 0.431 | feedback: 0.161 | question: 0.142
+YT_0027,Are we supposed to just guess what environment variables go in .env?,question,English,question,0.415047287940979,question: 0.415 | feedback: 0.189 | appreciation: 0.167
+YT_0028,my brain hurts already lol,other,English,other,0.2169737070798874,other: 0.217 | feedback: 0.209 | question: 0.165
+YT_0029,"link in bio/desc is broken, can u reupload the zip file?",resource_request,English,resource_request,0.33114609122276306,resource_request: 0.331 | question: 0.225 | feedback: 0.149
+YT_0030,isme stripe ki jagah razorpay integrate kar sakte h kya?,question,Hinglish,question,0.37325453758239746,question: 0.373 | appreciation: 0.204 | feedback: 0.204
+YT_0031,sub back krna bhai,spam,Hinglish,feedback,0.2930017113685608,feedback: 0.293 | appreciation: 0.175 | question: 0.163
+YT_0032,Thoda real-world project example leke samjhao toh aur maza aayega.,feedback,Hinglish,feedback,0.31406277418136597,feedback: 0.314 | appreciation: 0.235 | question: 0.234
+YT_0033,less talking more coding pls,feedback,English,feedback,0.19087772071361542,feedback: 0.191 | other: 0.188 | question: 0.182
+YT_0034,Where is the link to the research paper you mentioned at 02:10?,resource_request,English,question,0.3697114884853363,question: 0.370 | feedback: 0.174 | resource_request: 0.165
+YT_0035,I watched this yesterday.,other,English,feedback,0.22950641810894012,feedback: 0.230 | appreciation: 0.193 | other: 0.188
+YT_0036,सब्सक्राइब कर दो प्लीज 🙏,spam,Hindi,appreciation,0.5013701319694519,appreciation: 0.501 | feedback: 0.184 | question: 0.119
+YT_0037,"Mera naya gaming montage upload hua hai, channel pe jaake support dikhao!",spam,Hinglish,feedback,0.40097901225090027,feedback: 0.401 | appreciation: 0.290 | question: 0.137
+YT_0038,gold tier content,appreciation,English,appreciation,0.470569372177124,appreciation: 0.471 | feedback: 0.186 | question: 0.168
+YT_0039,ye tailwind v4 h ya v3?? mera config file hi nahi ban rha,question,Hinglish,question,0.338152140378952,question: 0.338 | feedback: 0.186 | resource_request: 0.141
+YT_0040,Bhai Figma design file share karoge kya practice ke liye?,resource_request,Hinglish,question,0.372240275144577,question: 0.372 | feedback: 0.195 | resource_request: 0.179
+YT_0041,नींद नहीं आ रही थी तो यही खोल लिया।,other,Hindi,feedback,0.2704571485519409,feedback: 0.270 | question: 0.211 | resource_request: 0.167
+YT_0042,ठीक है भाई।,other,Hindi,appreciation,0.2847749590873718,appreciation: 0.285 | feedback: 0.198 | other: 0.166
+YT_0043,इस प्रोजेक्ट का आर्किटेक्चर डायग्राम शेयर कर दीजिए।,resource_request,Hindi,appreciation,0.27807945013046265,appreciation: 0.278 | feedback: 0.268 | resource_request: 0.238
+YT_0044,बेस्ट कोडिंग चैनल ऑन यूट्यूब!,appreciation,Hindi,appreciation,0.41582322120666504,appreciation: 0.416 | feedback: 0.210 | question: 0.163
+YT_0045,Which embedding model gives better accuracy for multilingual text?,question,English,question,0.3516024053096771,question: 0.352 | feedback: 0.215 | appreciation: 0.212
+YT_0046,"कृपया थोड़ा धीरे समझाइए, बहुत तेज़ बोल रहे हैं।",feedback,Hindi,other,0.35616540908813477,other: 0.356 | question: 0.191 | feedback: 0.147
+YT_0047,इस मॉडल की एक्यूरेसी कितनी आती है रियल डेटा पर?,question,Hindi,question,0.45998919010162354,question: 0.460 | feedback: 0.204 | appreciation: 0.123
+YT_0048,क्या इसमें हिंदी कमेंट्स भी सही से क्लासिफाई हो जाएंगे?,question,Hindi,appreciation,0.3268398642539978,appreciation: 0.327 | question: 0.288 | feedback: 0.163
+YT_0049,Free Netflix aur Prime Video account chahiye toh meri profile check karo.,spam,Hinglish,feedback,0.32041001319885254,feedback: 0.320 | appreciation: 0.245 | question: 0.164
+YT_0050,"Like if you love your mom, ignore if you hate her! Subscribe to me!",spam,English,appreciation,0.3239116668701172,appreciation: 0.324 | feedback: 0.214 | other: 0.169
+YT_0051,बहुत शुक्रिया सर 🙏,appreciation,Hindi,appreciation,0.7654795050621033,appreciation: 0.765 | feedback: 0.065 | other: 0.059
+YT_0052,"थोड़ा स्लो पढ़ाओ भाई, नोट्स बनाने का टाइम नहीं मिल रहा।",feedback,Hindi,resource_request,0.256224125623703,resource_request: 0.256 | other: 0.213 | question: 0.205
+YT_0053,wait... how does that even compile without importing the type??,question,English,question,0.27212071418762207,question: 0.272 | feedback: 0.219 | resource_request: 0.182
+YT_0054,bas yuhi dekh rha tha,other,Hinglish,other,0.2725774049758911,other: 0.273 | feedback: 0.212 | question: 0.155
+YT_0055,Bhai aapki energy aur clarity dono top class hain.,appreciation,Hinglish,appreciation,0.4807592034339905,appreciation: 0.481 | feedback: 0.173 | question: 0.157
+YT_0056,"Thanks a lot bro, interview mein exact yahi question pucha tha!",appreciation,Hinglish,appreciation,0.5497120022773743,appreciation: 0.550 | question: 0.200 | feedback: 0.144
+YT_0057,indore se kaun h?,other,Hinglish,question,0.3387700617313385,question: 0.339 | feedback: 0.172 | appreciation: 0.155
+YT_0058,github repo dedo bhai jaldi,resource_request,Hinglish,resource_request,0.2387665957212448,resource_request: 0.239 | feedback: 0.194 | appreciation: 0.172
+YT_0059,It would be great if you showed the final working demo at the very beginning of the video.,feedback,English,feedback,0.3059971332550049,feedback: 0.306 | appreciation: 0.224 | question: 0.168
+YT_0060,"Content toh mast hai bhai, bas thoda audio level boost kar do.",feedback,Hinglish,feedback,0.2739962339401245,feedback: 0.274 | appreciation: 0.212 | question: 0.208
+YT_0061,Free Netflix and Spotify premium accounts! Check my pinned post.,spam,English,feedback,0.2927689552307129,feedback: 0.293 | appreciation: 0.219 | question: 0.153
+YT_0062,सस्ता लोन और क्रेडिट कार्ड बिना दस्तावेज़ के—अभी संपर्क करें।,spam,Hindi,feedback,0.2883632779121399,feedback: 0.288 | question: 0.232 | other: 0.206
+YT_0063,Itni clarity toh college ke professors bhi nahi dete jitni aapne di.,appreciation,Hinglish,other,0.2670520842075348,other: 0.267 | feedback: 0.192 | question: 0.174
+YT_0064,इतना छोटा फॉन्ट रखा है कि दूरबीन लेकर देखना पड़ रहा है कोड।,feedback,Hindi,resource_request,0.3195289373397827,resource_request: 0.320 | question: 0.234 | feedback: 0.187
+YT_0065,How does the router node decide between RAG and deterministic lookup?,question,English,question,0.30057284235954285,question: 0.301 | feedback: 0.268 | appreciation: 0.156
+YT_0066,"Please share your .env.example file, I missed a couple of keys.",resource_request,English,resource_request,0.22315120697021484,resource_request: 0.223 | feedback: 0.218 | appreciation: 0.187
+YT_0067,dataset kaha milega bro link dedo,resource_request,Hinglish,resource_request,0.19781886041164398,resource_request: 0.198 | appreciation: 0.197 | question: 0.190
+YT_0068,Pura project zip karke bhej do bhai.,resource_request,Hinglish,appreciation,0.2479441612958908,appreciation: 0.248 | resource_request: 0.242 | feedback: 0.185
+YT_0069,notes bhej do bhai insta ya telegram pe,resource_request,Hinglish,resource_request,0.2655642032623291,resource_request: 0.266 | appreciation: 0.218 | feedback: 0.183
+YT_0070,"Bhai video mein bola tha description mein code milega, par wahan toh hawa hai 😂",resource_request,Hinglish,feedback,0.2706686556339264,feedback: 0.271 | question: 0.250 | resource_request: 0.163
+YT_0071,bhai next video kab aayegi is series ki??,question,Hinglish,question,0.37258997559547424,question: 0.373 | feedback: 0.286 | appreciation: 0.131
+YT_0072,The background music is a bit too loud compared to your voice.,feedback,English,feedback,0.23814211785793304,feedback: 0.238 | other: 0.234 | question: 0.155
+YT_0073,हर एक स्टेप को इतनी बारीकी से समझाने के लिए शुक्रिया।,appreciation,Hindi,appreciation,0.9106571674346924,appreciation: 0.911 | question: 0.032 | feedback: 0.021
+YT_0074,Great tutorial!,appreciation,English,appreciation,0.3884049654006958,appreciation: 0.388 | feedback: 0.200 | question: 0.190
+YT_0075,"Honestly, I came here expecting another clickbait video, glad I was wrong!",appreciation,English,other,0.35239097476005554,other: 0.352 | spam: 0.247 | feedback: 0.175
+YT_0076,सस्ते दाम में यूट्यूब वॉचटाइम और फॉलोअर्स खरीदने के लिए संपर्क करें।,spam,Hindi,feedback,0.4025256633758545,feedback: 0.403 | appreciation: 0.257 | other: 0.135
+YT_0077,Where do you configure the webhook secret in the Google Cloud console?,question,English,question,0.30817753076553345,question: 0.308 | appreciation: 0.194 | feedback: 0.187
+YT_0078,free giveaway on my channel right now!!,spam,English,appreciation,0.3519875705242157,appreciation: 0.352 | feedback: 0.203 | other: 0.161
+YT_0079,"मेरा नया गाना आ गया है, मेरे चैनल पर जाकर ज़रूर सुनें!",spam,Hindi,feedback,0.38213643431663513,feedback: 0.382 | appreciation: 0.291 | question: 0.168
+YT_0080,मेरे चैनल को भी सब्सक्राइब कर दीजिए।,spam,Hindi,appreciation,0.31882548332214355,appreciation: 0.319 | feedback: 0.238 | question: 0.152
+YT_0081,give repo link pls,resource_request,English,resource_request,0.40658271312713623,resource_request: 0.407 | appreciation: 0.183 | feedback: 0.144
+YT_0082,Please speak a little louder and clearer during the diagram walkthrough.,feedback,English,feedback,0.27835556864738464,feedback: 0.278 | appreciation: 0.212 | question: 0.190
+YT_0083,Subtitles on kar do bhai video pe.,feedback,Hinglish,feedback,0.33388376235961914,feedback: 0.334 | appreciation: 0.245 | question: 0.155
+YT_0084,"Awesome work man, everything worked on the very first try!",appreciation,English,appreciation,0.42941880226135254,appreciation: 0.429 | feedback: 0.192 | question: 0.143
+YT_0085,bro code link pls 😭🙏 description mein nahi hai,resource_request,Hinglish,other,0.2996422052383423,other: 0.300 | feedback: 0.174 | resource_request: 0.167
+YT_0086,SQL queries ki file share kar do please.,resource_request,Hinglish,resource_request,0.25884634256362915,resource_request: 0.259 | feedback: 0.215 | question: 0.207
+YT_0087,"Deprecated library version use mat karo bhai, latest docs follow karo.",feedback,Hinglish,resource_request,0.2496236264705658,resource_request: 0.250 | feedback: 0.217 | other: 0.166
+YT_0088,हाज़िरी लगाओ दोस्तों 🙋‍♂️,other,Hindi,appreciation,0.363740473985672,appreciation: 0.364 | feedback: 0.178 | question: 0.165
+YT_0089,कृपया डिस्क्रिप्शन में गिटहब (GitHub) रिपॉजिटरी का लिंक दे दीजिए।,resource_request,Hindi,feedback,0.3142802119255066,feedback: 0.314 | resource_request: 0.253 | question: 0.183
+YT_0090,Literally me trying to debug at 2 AM 😂,other,English,feedback,0.22220784425735474,feedback: 0.222 | other: 0.211 | question: 0.175
+YT_0091,Just putting this in my Watch Later playlist for the weekend.,other,English,feedback,0.3016555905342102,feedback: 0.302 | appreciation: 0.295 | other: 0.132
+YT_0092,Really appreciate the honest trade-offs section at the end.,appreciation,English,appreciation,0.580466628074646,appreciation: 0.580 | feedback: 0.187 | question: 0.107
+YT_0093,"need the prompt template rn, typing it from the screen is painful lol",resource_request,English,appreciation,0.25287356972694397,appreciation: 0.253 | resource_request: 0.199 | feedback: 0.195
+YT_0094,"माइक की क्वालिटी थोड़ी सुधार लीजिए, हल्की सी गूंज आ रही है।",feedback,Hindi,feedback,0.2560693025588989,feedback: 0.256 | other: 0.214 | appreciation: 0.193
+YT_0095,Contact Mr. Robert on Telegram for legit binary options recovery!,spam,English,feedback,0.23735621571540833,feedback: 0.237 | question: 0.204 | other: 0.177
+YT_0096,कैसे किया ये??,question,Hindi,question,0.3467464745044708,question: 0.347 | feedback: 0.188 | other: 0.183
+YT_0097,aaj light chali gayi thi isliye late dekha,other,Hinglish,feedback,0.25341957807540894,feedback: 0.253 | other: 0.203 | question: 0.159
+YT_0098,"Wait, why didn't you normalize the embeddings before cosine similarity?",question,English,question,0.36813488602638245,question: 0.368 | feedback: 0.204 | appreciation: 0.140
+YT_0099,10/10 explanation brooo 🙌,appreciation,English,appreciation,0.43936750292778015,appreciation: 0.439 | question: 0.174 | feedback: 0.157
+YT_0100,क्या इसे मोबाइल से भी रन कर सकते हैं या पीसी चाहिए?,question,Hindi,question,0.3739032447338104,question: 0.374 | feedback: 0.230 | appreciation: 0.202
+YT_0101,Bhai tumne kaunsa mic use kiya hai audio ke liye?,question,Hinglish,question,0.4184425473213196,question: 0.418 | feedback: 0.225 | other: 0.127
+YT_0102,"दिल जीत लिया भाई आपने, सुपर से भी ऊपर!",appreciation,Hindi,appreciation,0.5297629833221436,appreciation: 0.530 | question: 0.167 | feedback: 0.145
+YT_0103,"आपने बैकएंड और फ्रंटएंड को कैसे कनेक्ट किया, थोड़ा और समझाएंगे?",question,Hindi,question,0.658219575881958,question: 0.658 | feedback: 0.162 | resource_request: 0.087
+YT_0104,Ek baar apna VS Code settings.json share kar do bhai.,resource_request,Hinglish,appreciation,0.2783116400241852,appreciation: 0.278 | feedback: 0.238 | question: 0.178
+YT_0105,too fast bro slow down a lil bit 🙏,feedback,English,other,0.2387324571609497,other: 0.239 | feedback: 0.215 | spam: 0.184
+YT_0106,ye kaunsa theme h vs code ka?,question,Hinglish,question,0.4681285619735718,question: 0.468 | feedback: 0.153 | appreciation: 0.153
+YT_0107,I have an exam tomorrow and somehow I ended up watching coding videos.,other,English,question,0.22370854020118713,question: 0.224 | appreciation: 0.202 | feedback: 0.195
+YT_0108,अगर डेटाबेस में डुप्लीकेट एंट्री आ जाए तो उसे कैसे हैंडल करेंगे?,question,Hindi,question,0.35077548027038574,question: 0.351 | feedback: 0.187 | spam: 0.174
+YT_0109,भाई लोग प्लीज सपोर्ट करो मेरे चैनल को 🙏🙏,spam,Hindi,appreciation,0.4199499785900116,appreciation: 0.420 | feedback: 0.184 | other: 0.166
+YT_0110,Kitne comments per minute process kar sakta hai ye pipeline?,question,Hinglish,question,0.37204092741012573,question: 0.372 | feedback: 0.187 | appreciation: 0.178
+YT_0111,Mera 4GB RAM wala laptop ye dekh ke rone laga hai 😭,other,Hinglish,other,0.2413971871137619,other: 0.241 | feedback: 0.215 | question: 0.185
+YT_0112,"100% genuine part-time work from home job, bio mein link hai.",spam,Hinglish,feedback,0.2821619510650635,feedback: 0.282 | question: 0.247 | resource_request: 0.222
+YT_0113,"मेरा चैनल भी देख लो भाई, बहुत मेहनत करता हूं।",spam,Hindi,appreciation,0.2748887836933136,appreciation: 0.275 | feedback: 0.254 | question: 0.169
+YT_0114,"Support small YouTubers guys, sub to me!",spam,Hinglish,appreciation,0.49744096398353577,appreciation: 0.497 | feedback: 0.288 | question: 0.081
+YT_0115,Can you share the playlist for the full series?,resource_request,English,question,0.3701643943786621,question: 0.370 | feedback: 0.237 | appreciation: 0.183
+YT_0116,What is the time complexity of this approach compared to using a hash map?,question,English,question,0.3579257130622864,question: 0.358 | feedback: 0.226 | appreciation: 0.142
+YT_0117,सोर्स कोड का ज़िप फाइल ड्राइव पर अपलोड कर दीजिए प्लीज।,resource_request,Hindi,resource_request,0.38235634565353394,resource_request: 0.382 | feedback: 0.196 | question: 0.146
+YT_0118,टेलीग्राम पर जुड़ें और हर दिन ट्रेडिंग से पक्का मुनाफा कमाएं @trade_guru,spam,Hindi,feedback,0.3552913963794708,feedback: 0.355 | appreciation: 0.204 | question: 0.163
+YT_0119,"Docker compose up karne par port 5432 already in use bol raha hai, kaise fix karun?",question,Hinglish,question,0.43951141834259033,question: 0.440 | feedback: 0.215 | resource_request: 0.114
+YT_0120,Raat ke 3 baje kaun-kaun coding kar raha hai attendance lagao!,other,Hinglish,resource_request,0.25853657722473145,resource_request: 0.259 | feedback: 0.212 | question: 0.199
+YT_0121,Thank you for always keeping your tutorials up to date.,appreciation,English,appreciation,0.5744519829750061,appreciation: 0.574 | feedback: 0.201 | question: 0.113
+YT_0122,भाई इस प्रेजेंटेशन की स्लाइड्स टेलीग्राम पर डाल देना।,resource_request,Hindi,feedback,0.2804265320301056,feedback: 0.280 | appreciation: 0.190 | resource_request: 0.181
+YT_0123,"आपने जो डेटासेट इस्तेमाल किया है, उसका लिंक शेयर कर दें।",resource_request,Hindi,feedback,0.3594052791595459,feedback: 0.359 | resource_request: 0.231 | appreciation: 0.146
+YT_0124,Try lowering the fan noise in the background next time.,feedback,English,feedback,0.24569213390350342,feedback: 0.246 | other: 0.205 | appreciation: 0.158
+YT_0125,"Bhai mere channel pe giveaway hai, participate karo!",spam,Hinglish,appreciation,0.4409104585647583,appreciation: 0.441 | feedback: 0.228 | question: 0.139
+YT_0126,फ्री रिचार्ज ट्रिक मेरे चैनल पर है।,spam,Hindi,feedback,0.27338114380836487,feedback: 0.273 | appreciation: 0.223 | question: 0.175
+YT_0127,Kal semester exam hai aur main yahan YouTube pe baitha hun 😂,other,Hinglish,feedback,0.25608670711517334,feedback: 0.256 | appreciation: 0.205 | question: 0.204
+YT_0128,gajab ka content h yaar ❤️,appreciation,Hinglish,appreciation,0.2540571391582489,appreciation: 0.254 | feedback: 0.220 | question: 0.201
+YT_0129,Is pgvector faster than Pinecone for datasets under 1 million rows?,question,English,question,0.3073822855949402,question: 0.307 | feedback: 0.219 | appreciation: 0.206
+YT_0130,"बिना किसी फालतू बात के सीधे काम की चीज सिखाई, बहुत बढ़िया!",appreciation,Hindi,appreciation,0.4467981457710266,appreciation: 0.447 | question: 0.195 | other: 0.153
+YT_0131,आज संडे है।,other,Hindi,feedback,0.22321274876594543,feedback: 0.223 | appreciation: 0.190 | other: 0.181
+YT_0132,"Fantastic video, liked and shared with my team!",appreciation,English,appreciation,0.4800463914871216,appreciation: 0.480 | feedback: 0.308 | question: 0.091
+YT_0133,I'd love to try this out if you ever decide to share the code with us mortals.,resource_request,English,feedback,0.24889346957206726,feedback: 0.249 | appreciation: 0.248 | question: 0.211
+YT_0134,"Bahut badhiya kaam kar rahe ho bhai, full support!",appreciation,Hinglish,appreciation,0.4894693195819855,appreciation: 0.489 | feedback: 0.187 | question: 0.117
+YT_0135,attendance lagao guys 👇,other,Hinglish,other,0.26521173119544983,other: 0.265 | appreciation: 0.210 | feedback: 0.182
+YT_0136,"Respect bhai, har ek edge case cover kiya hai aapne.",appreciation,Hinglish,appreciation,0.5634984374046326,appreciation: 0.563 | feedback: 0.151 | question: 0.132
+YT_0137,Can someone explain line 42? I'm completely lost on the recursion part.,question,English,question,0.3941863179206848,question: 0.394 | other: 0.166 | feedback: 0.150
+YT_0138,dm on insta for paid promotion,spam,Hinglish,appreciation,0.2510536015033722,appreciation: 0.251 | feedback: 0.183 | spam: 0.158
+YT_0139,"Bhai mere system mein pip install karne par dependency conflict aa raha hai, kya karun?",question,Hinglish,question,0.4071691930294037,question: 0.407 | feedback: 0.270 | resource_request: 0.121
+YT_0140,भाई फ्री में होस्टिंग कहां मिलेगी इसके लिए?,question,Hindi,question,0.33756083250045776,question: 0.338 | feedback: 0.249 | resource_request: 0.134
+YT_0141,thx bro u r a lifesaver 🙏,appreciation,English,appreciation,0.5942143797874451,appreciation: 0.594 | feedback: 0.149 | question: 0.100
+YT_0142,सुपर वीडियो भैया ❤️,appreciation,Hindi,appreciation,0.4194768965244293,appreciation: 0.419 | feedback: 0.246 | question: 0.160
+YT_0143,bro zoom in pls i cant see a single line on my phone 😭,feedback,English,other,0.27066242694854736,other: 0.271 | question: 0.183 | feedback: 0.167
+YT_0144,sheeeesh that architecture diagram is clean af,appreciation,English,appreciation,0.2804201543331146,appreciation: 0.280 | feedback: 0.217 | question: 0.189
+YT_0145,"Yaar starter repo ka link de do, setup karne mein bahut time ja raha hai.",resource_request,Hinglish,resource_request,0.30495044589042664,resource_request: 0.305 | appreciation: 0.203 | feedback: 0.191
+YT_0146,I remember watching your older tutorials back in 2023!,other,English,feedback,0.28675898909568787,feedback: 0.287 | question: 0.200 | appreciation: 0.179
+YT_0147,"वीडियो बहुत अच्छा है, बस आवाज़ थोड़ी धीमी है।",feedback,Hindi,feedback,0.31225815415382385,feedback: 0.312 | other: 0.200 | appreciation: 0.192
+YT_0148,क्या इसके लिए जीपीयू (GPU) होना ज़रूरी है?,question,Hindi,question,0.37886160612106323,question: 0.379 | feedback: 0.243 | appreciation: 0.165
+YT_0149,Roadmap PDF ka link kahan milega bhai?,resource_request,Hinglish,resource_request,0.3145780563354492,resource_request: 0.315 | question: 0.253 | appreciation: 0.179
+YT_0150,Adding YouTube chapters/timestamps would make this 30-minute video much easier to navigate.,feedback,English,feedback,0.3565094470977783,feedback: 0.357 | appreciation: 0.224 | question: 0.169
+YT_0151,Great job covering edge cases like rate limits and retries.,appreciation,English,appreciation,0.3748829960823059,appreciation: 0.375 | feedback: 0.277 | question: 0.206
+YT_0152,Notification aate hi click kar diya.,other,Hinglish,appreciation,0.3241361379623413,appreciation: 0.324 | feedback: 0.221 | other: 0.140
+YT_0153,same pinch bro 😂,other,Hinglish,feedback,0.2039109170436859,feedback: 0.204 | appreciation: 0.180 | other: 0.178
+YT_0154,Your mic has a slight echo in this recording; a pop filter or noise gate would help.,feedback,English,feedback,0.28418654203414917,feedback: 0.284 | appreciation: 0.210 | question: 0.182
+YT_0155,कृपया डॉकर फाइल और सेटअप गाइड शेयर करें।,resource_request,Hindi,resource_request,0.6233439445495605,resource_request: 0.623 | feedback: 0.131 | question: 0.098
+YT_0156,Bro dataset ka CSV file Telegram pe upload kar dena.,resource_request,Hinglish,appreciation,0.3226231336593628,appreciation: 0.323 | feedback: 0.222 | question: 0.141
+YT_0157,zoom in plz,feedback,English,appreciation,0.3158414661884308,appreciation: 0.316 | feedback: 0.187 | resource_request: 0.164
+YT_0158,watching during my lunch break 🥪,other,English,feedback,0.22682660818099976,feedback: 0.227 | other: 0.224 | appreciation: 0.172
+YT_0159,Kya ye free tier Gemini API limit mein chal jayega?,question,Hinglish,question,0.3789338171482086,question: 0.379 | feedback: 0.207 | appreciation: 0.153
+YT_0160,The neo-brutalist UI looks so crisp and refreshing compared to generic dashboards.,appreciation,English,appreciation,0.37620604038238525,appreciation: 0.376 | feedback: 0.214 | question: 0.147
+YT_0161,bhai main toh bas comment section padhne aaya hun 😂,other,Hinglish,feedback,0.243357315659523,feedback: 0.243 | appreciation: 0.209 | other: 0.197
+YT_0162,"audio is super low on the left channel only, pls fix mic",feedback,English,other,0.21555660665035248,other: 0.216 | appreciation: 0.213 | feedback: 0.204
+YT_0163,"Get cheap SMM panel followers, likes, and watch hours—visit boostfast[.]xyz",spam,English,appreciation,0.4718758463859558,appreciation: 0.472 | feedback: 0.268 | question: 0.086
+YT_0164,You skipped the database migration step a bit too fast for beginners.,feedback,English,other,0.25110357999801636,other: 0.251 | feedback: 0.237 | spam: 0.177
+YT_0165,"आपने डेटाबेस वाला हिस्सा बहुत जल्दी खत्म कर दिया, थोड़ा और समझाना चाहिए था।",feedback,Hindi,other,0.31724420189857483,other: 0.317 | question: 0.204 | feedback: 0.168
+YT_0166,हर स्टेप को थोड़ा और विस्तार से बताएं।,feedback,Hindi,feedback,0.31027063727378845,feedback: 0.310 | question: 0.279 | appreciation: 0.149
+YT_0167,"1000 सब्सक्राइबर्स पूरे करवा दो दोस्तों, मेरा चैनल चेक करो।",spam,Hindi,feedback,0.3000646233558655,feedback: 0.300 | appreciation: 0.258 | question: 0.240
+YT_0168,op bhai op 🔥🔥🔥,appreciation,Hinglish,appreciation,0.2579573392868042,appreciation: 0.258 | feedback: 0.204 | other: 0.192
+YT_0169,क्या बिना कोडिंग बैकग्राउंड वाले भी इसे समझ सकते हैं?,question,Hindi,question,0.5239037871360779,question: 0.524 | resource_request: 0.144 | feedback: 0.124
+YT_0170,Try not to use deprecated syntax from older library versions.,feedback,English,feedback,0.22667716443538666,feedback: 0.227 | resource_request: 0.197 | appreciation: 0.190
+YT_0171,Mock data JSON file share kar do testing ke liye.,resource_request,Hinglish,appreciation,0.31615784764289856,appreciation: 0.316 | feedback: 0.294 | question: 0.140
+YT_0172,Bhai interview questions ki sheet share kar do.,resource_request,Hinglish,appreciation,0.25083431601524353,appreciation: 0.251 | question: 0.246 | feedback: 0.222
+YT_0173,work from home daily payout msg me,spam,Hinglish,appreciation,0.35709649324417114,appreciation: 0.357 | feedback: 0.207 | resource_request: 0.149
+YT_0174,Could you provide the Docker Compose file for PostgreSQL + pgvector?,resource_request,English,question,0.329767644405365,question: 0.330 | feedback: 0.215 | resource_request: 0.155
+YT_0175,Bhai frontend aur backend ek hi repo mein rakhna better hai ya alag-alag?,question,Hinglish,question,0.287537157535553,question: 0.288 | appreciation: 0.224 | feedback: 0.184
+YT_0176,Would be nice if the description actually had the promised GitHub link...,resource_request,English,resource_request,0.21733734011650085,resource_request: 0.217 | feedback: 0.193 | appreciation: 0.182
+YT_0177,early gang 👀,other,English,other,0.19467242062091827,other: 0.195 | feedback: 0.187 | question: 0.174
+YT_0178,रात के 2 बजे कौन-कौन यह वीडियो देख रहा है?,other,Hindi,question,0.46080341935157776,question: 0.461 | feedback: 0.229 | other: 0.156
+YT_0179,कृपया इस टॉपिक पर एक और डिटेल वीडियो बनाइए।,feedback,Hindi,feedback,0.42432937026023865,feedback: 0.424 | question: 0.233 | resource_request: 0.128
+YT_0180,add timestamps next time 🙏,feedback,English,feedback,0.23609623312950134,feedback: 0.236 | appreciation: 0.210 | other: 0.159
+YT_0181,"Watch later mein daal diya hai, weekend pe dekhunga.",other,Hinglish,feedback,0.30344143509864807,feedback: 0.303 | other: 0.199 | question: 0.172
+YT_0182,Does this tutorial cover unit testing with pytest as well?,question,English,question,0.4306457042694092,question: 0.431 | appreciation: 0.187 | feedback: 0.170
+YT_0183,जय हिंद 🇮🇳,other,Hindi,appreciation,0.2800125181674957,appreciation: 0.280 | other: 0.186 | question: 0.176
+YT_0184,"शुरुआत का इंट्रो थोड़ा लंबा हो गया, सीधे टॉपिक पर आना बेहतर रहेगा।",feedback,Hindi,feedback,0.26720887422561646,feedback: 0.267 | question: 0.233 | appreciation: 0.227
+YT_0185,🔥🔥,other,English,appreciation,0.22444958984851837,appreciation: 0.224 | other: 0.197 | feedback: 0.182
+YT_0186,"Shuru mein laga tha thoda tough hoga, par aapne bahut easy bana diya.",appreciation,Hinglish,feedback,0.3098469078540802,feedback: 0.310 | appreciation: 0.185 | other: 0.179
+YT_0187,legend ho bhai aap 🙏❤️,appreciation,Hinglish,appreciation,0.4896375238895416,appreciation: 0.490 | feedback: 0.152 | question: 0.128
+YT_0188,2026 squad present!,other,Hinglish,appreciation,0.27720320224761963,appreciation: 0.277 | feedback: 0.215 | question: 0.170
+YT_0189,2026 anyone?,other,English,question,0.28636670112609863,question: 0.286 | feedback: 0.191 | appreciation: 0.168
+YT_0190,"Guys maine bhi is topic pe ek short video banaya hai, mere channel pe jaake dekho!",spam,Hinglish,feedback,0.38567429780960083,feedback: 0.386 | question: 0.254 | appreciation: 0.171
+YT_0191,Is video ke handwritten notes ya PDF mil sakte hain kya?,resource_request,Hinglish,question,0.44633546471595764,question: 0.446 | resource_request: 0.250 | feedback: 0.157
+YT_0192,अगर आप अपनी माँ से प्यार करते हैं तो मेरे चैनल को सब्सक्राइब करें।,spam,Hindi,appreciation,0.8392240405082703,appreciation: 0.839 | feedback: 0.057 | question: 0.039
+YT_0193,bhai pdf dedo pls,resource_request,Hinglish,resource_request,0.3468206822872162,resource_request: 0.347 | feedback: 0.163 | question: 0.143
+YT_0194,Bhai Postman collection export karke drive link de do.,resource_request,Hinglish,resource_request,0.2870021164417267,resource_request: 0.287 | feedback: 0.232 | appreciation: 0.176
+YT_0195,How many hours did it take you to build this full-stack project?,question,English,question,0.4574192464351654,question: 0.457 | feedback: 0.173 | appreciation: 0.146
+YT_0196,Bhai JWT token localStorage mein store karna safe rehta hai kya?,question,Hinglish,question,0.3581402003765106,question: 0.358 | feedback: 0.225 | other: 0.137
+YT_0197,"यह वीडियो मेरे इंटरव्यू की तैयारी के लिए बहुत काम आया, शुक्रिया!",appreciation,Hindi,appreciation,0.9555407166481018,appreciation: 0.956 | question: 0.019 | feedback: 0.018
+YT_0198,so clean!!,appreciation,English,appreciation,0.25494322180747986,appreciation: 0.255 | feedback: 0.191 | question: 0.191
+YT_0199,This is hands down the clearest explanation of LangGraph I have seen on YouTube.,appreciation,English,appreciation,0.29948264360427856,appreciation: 0.299 | feedback: 0.253 | question: 0.227
+YT_0200,Telegram join karo free stock market calls ke liye!,spam,Hinglish,feedback,0.28760212659835815,feedback: 0.288 | appreciation: 0.267 | question: 0.181
+YT_0201,thnx bhaijaan 🙏,appreciation,Hinglish,appreciation,0.48245787620544434,appreciation: 0.482 | feedback: 0.152 | other: 0.120
+YT_0202,मेरा लैपटॉप तो यह कोड सुनकर ही हैंग हो गया 😂,other,Hindi,resource_request,0.26643696427345276,resource_request: 0.266 | feedback: 0.231 | other: 0.174
+YT_0203,Can you send the link to your Discord server?,resource_request,English,question,0.27209988236427307,question: 0.272 | appreciation: 0.215 | feedback: 0.145
+YT_0204,इस सॉफ्टवेयर का डाउनलोड लिंक कहां मिलेगा?,resource_request,Hindi,resource_request,0.31589096784591675,resource_request: 0.316 | question: 0.257 | feedback: 0.176
+YT_0205,मेरी प्रोफाइल चेक करो फ्री गिफ्ट के लिए।,spam,Hindi,appreciation,0.39564916491508484,appreciation: 0.396 | question: 0.169 | feedback: 0.152
+YT_0206,"Wait so if confidence < 0.7 it goes to human review, what if it's 0.70 exact?",question,English,question,0.3164414167404175,question: 0.316 | feedback: 0.243 | other: 0.158
+YT_0207,"bhai kya hi video banayi h, goosebumps aa gye 🙌",appreciation,Hinglish,feedback,0.3387523293495178,feedback: 0.339 | question: 0.327 | other: 0.118
+YT_0208,"Thank you so much bhai, mera hackathon project bach gaya is video ki wajah se!",appreciation,Hinglish,appreciation,0.7574431896209717,appreciation: 0.757 | feedback: 0.114 | question: 0.057
+YT_0209,The white background in your slides is blinding when watching at night—dark mode please!,feedback,English,other,0.27921828627586365,other: 0.279 | feedback: 0.276 | question: 0.161
+YT_0210,इसमें कितने दिन लगेंगे सीखने में?,question,Hindi,question,0.3341686725616455,question: 0.334 | feedback: 0.196 | appreciation: 0.148
+YT_0211,Is research paper ka link mil jayega kya jo aapne dikhaya?,resource_request,Hinglish,question,0.39173802733421326,question: 0.392 | resource_request: 0.229 | feedback: 0.185
+YT_0212,ज़ूम करो भाई दिख नहीं रहा,feedback,Hindi,other,0.28773877024650574,other: 0.288 | feedback: 0.249 | question: 0.153
+YT_0213,घर बैठे रोज़ाना ₹5000 कमाने के लिए मेरे व्हाट्सएप नंबर पर मैसेज करें।,spam,Hindi,feedback,0.3294888734817505,feedback: 0.329 | appreciation: 0.225 | other: 0.155
+YT_0214,You just earned a loyal subscriber. Brilliant breakdown!,appreciation,English,appreciation,0.47726327180862427,appreciation: 0.477 | feedback: 0.218 | question: 0.132
+YT_0215,"insane value for free, tysm!!",appreciation,English,other,0.2061477154493332,other: 0.206 | feedback: 0.203 | appreciation: 0.170
+YT_0216,bhai explanation achha h par video editing thodi aur crisp ho sakti h,feedback,Hinglish,feedback,0.29929041862487793,feedback: 0.299 | appreciation: 0.286 | question: 0.199
+YT_0217,Tap my profile picture for free Robux and V-Bucks generator!,spam,English,appreciation,0.3358205258846283,appreciation: 0.336 | feedback: 0.192 | resource_request: 0.176
+YT_0218,Earn passive income effortlessly! Ask me how in the replies.,spam,English,question,0.45501887798309326,question: 0.455 | appreciation: 0.188 | feedback: 0.186
+YT_0219,क्या आप इस प्रोजेक्ट का सोर्स कोड शेयर कर सकते हैं?,resource_request,Hindi,question,0.44372662901878357,question: 0.444 | feedback: 0.191 | appreciation: 0.180
+YT_0220,Is project ko resume mein daal sakte hain kya placements ke liye?,question,Hinglish,question,0.5002375245094299,question: 0.500 | feedback: 0.184 | appreciation: 0.159
+YT_0221,colab link share kardo bhai,resource_request,Hinglish,appreciation,0.2801956534385681,appreciation: 0.280 | feedback: 0.209 | resource_request: 0.191
+YT_0222,Maybe split 1-hour mega tutorials into 15-minute focused parts.,feedback,English,feedback,0.2904413044452667,feedback: 0.290 | appreciation: 0.255 | question: 0.172
+YT_0223,कल मेरा एग्जाम है और मैं अभी यूट्यूब चला रहा हूं।,other,Hindi,feedback,0.3024415969848633,feedback: 0.302 | question: 0.225 | other: 0.151
+YT_0224,Should I learn FastAPI or Django first if I already know basic Python?,question,English,question,0.40714824199676514,question: 0.407 | feedback: 0.206 | resource_request: 0.127
+YT_0225,कृपया रिक्वायरमेंट्स फाइल (requirements.txt) भी दे दें।,resource_request,Hindi,resource_request,0.3116075396537781,resource_request: 0.312 | feedback: 0.247 | appreciation: 0.180
+YT_0226,"Mujhe support karo dosto, main bhi coding videos dalta hun.",spam,Hinglish,appreciation,0.3095758557319641,appreciation: 0.310 | feedback: 0.300 | question: 0.168
+YT_0227,YouTube algorithm ne aaj sahi recommendation diya hai.,other,Hinglish,feedback,0.4179026186466217,feedback: 0.418 | appreciation: 0.300 | question: 0.119
+YT_0228,कोड लिंक प्लीज,resource_request,Hindi,resource_request,0.31566354632377625,resource_request: 0.316 | appreciation: 0.206 | feedback: 0.204
+YT_0229,Looking for remote data entry jobs paying $50/hr? Check my bio.,spam,English,question,0.27337121963500977,question: 0.273 | feedback: 0.240 | appreciation: 0.173
+YT_0230,"आवाज़ बहुत कम आ रही है भाई, वॉल्यूम बढ़ाओ थोड़ा।",feedback,Hindi,other,0.2653428316116333,other: 0.265 | feedback: 0.254 | question: 0.149
+YT_0231,यह कोड कैसे काम करता है?,question,Hindi,question,0.41766825318336487,question: 0.418 | feedback: 0.172 | resource_request: 0.164
+YT_0232,Hello from Canada!,other,English,appreciation,0.2660265862941742,appreciation: 0.266 | other: 0.188 | feedback: 0.170
+YT_0233,"Your pacing, visuals, and code structure are top-notch. Subscribed!",appreciation,English,appreciation,0.43421870470046997,appreciation: 0.434 | feedback: 0.224 | resource_request: 0.166
+YT_0234,Ye sirf English comments pe chalta hai ya Hinglish bhi handle karta hai?,question,Hinglish,question,0.41924092173576355,question: 0.419 | appreciation: 0.191 | feedback: 0.169
+YT_0235,Thank you so much! You saved me hours of debugging today.,appreciation,English,appreciation,0.7042142152786255,appreciation: 0.704 | feedback: 0.102 | question: 0.094
+YT_0236,wat library is that at 2:11?,question,English,question,0.328097939491272,question: 0.328 | feedback: 0.175 | appreciation: 0.160
+YT_0237,Link to the Figma UI kit please!,resource_request,English,appreciation,0.24303565919399261,appreciation: 0.243 | resource_request: 0.235 | feedback: 0.205
+YT_0238,Crypto aur binary trading se daily profit kamane ke liye WhatsApp karo +91-9876500000.,spam,Hinglish,feedback,0.3466279208660126,feedback: 0.347 | question: 0.170 | other: 0.169
+YT_0239,sub krdo bhai 500 hone wale h pls 😭🙏,spam,Hinglish,appreciation,0.3680099546909332,appreciation: 0.368 | feedback: 0.191 | question: 0.145
+YT_0240,Could you zoom in on the code editor next time? It's hard to read on mobile.,feedback,English,question,0.3101499080657959,question: 0.310 | resource_request: 0.190 | feedback: 0.187
+YT_0241,bro drop the github link asap 🔥,resource_request,English,other,0.24364657700061798,other: 0.244 | resource_request: 0.192 | feedback: 0.168
+YT_0242,This series has taught me more than my entire semester course.,appreciation,English,appreciation,0.3180813193321228,appreciation: 0.318 | feedback: 0.281 | question: 0.188
+YT_0243,यूट्यूब पर इतना साफ और सटीक एक्सप्लेनेशन पहली बार देखा है।,appreciation,Hindi,question,0.24797287583351135,question: 0.248 | appreciation: 0.246 | feedback: 0.238
+YT_0244,Can we deploy this directly to Vercel without a custom backend?,question,English,question,0.258600652217865,question: 0.259 | appreciation: 0.228 | feedback: 0.198
+YT_0245,"Great topic, though the intro dragged on for almost 4 minutes before any coding started.",feedback,English,appreciation,0.24081148207187653,appreciation: 0.241 | question: 0.216 | feedback: 0.209
+YT_0246,What VS Code theme and font are you using in this video?,question,English,question,0.5094912052154541,question: 0.509 | feedback: 0.188 | appreciation: 0.141
+YT_0247,free ipl match app link in my profile,spam,Hinglish,appreciation,0.23375800251960754,appreciation: 0.234 | feedback: 0.196 | resource_request: 0.190
+YT_0248,i also make tech videos pls visit my page,spam,English,feedback,0.3020716905593872,feedback: 0.302 | appreciation: 0.258 | resource_request: 0.143
+YT_0249,Huge thanks from Brazil! Your videos helped me land my first backend role.,appreciation,English,appreciation,0.6409541368484497,appreciation: 0.641 | feedback: 0.191 | question: 0.095
+YT_0250,भाई ये लोकलहोस्ट पर चल रहा है पर सर्वर पर फेल क्यों हो रहा है?? 😭,question,Hindi,question,0.47756585478782654,question: 0.478 | feedback: 0.191 | other: 0.138
+YT_0251,वीडियो में 6:30 पर आपने कौन सी लाइब्रेरी इम्पोर्ट की है?,question,Hindi,question,0.5601603388786316,question: 0.560 | feedback: 0.203 | resource_request: 0.089
+YT_0252,"पहले लगा था बोरिंग होगा, पर पूरा वीडियो देखने के बाद बहुत कुछ सीखने को मिला।",appreciation,Hindi,feedback,0.42988836765289307,feedback: 0.430 | question: 0.193 | other: 0.183
+YT_0253,Testing my new mechanical keyboard while watching this.,other,English,feedback,0.25603824853897095,feedback: 0.256 | question: 0.226 | resource_request: 0.175
+YT_0254,anyone know y my localhost:3000 is blank after npm run dev?? pls help,question,English,question,0.26039642095565796,question: 0.260 | other: 0.233 | feedback: 0.219
+YT_0255,"बहुत बढ़िया भैया, ऐसे ही आगे बढ़ते रहो।",appreciation,Hindi,appreciation,0.560483455657959,appreciation: 0.560 | feedback: 0.163 | question: 0.106
+YT_0256,Yaar ye async task Celery se hi karna zaroori hai ya BackgroundTasks se ho jayega?,question,Hinglish,question,0.3263167142868042,question: 0.326 | feedback: 0.212 | appreciation: 0.209
+YT_0257,Aaj Sunday hai toh pura din yahi chalega.,other,Hinglish,feedback,0.23024259507656097,feedback: 0.230 | appreciation: 0.195 | other: 0.187
+YT_0258,how u get that clean terminal prompt?? looks sick 🔥,question,English,question,0.3213830888271332,question: 0.321 | feedback: 0.225 | resource_request: 0.198
+YT_0259,"Pehle final demo dikha diya karo video ke start mein, interest bana rehta hai.",feedback,Hinglish,feedback,0.38652342557907104,feedback: 0.387 | appreciation: 0.246 | question: 0.211
+YT_0260,thoda slow bolo bro,feedback,Hinglish,other,0.21504592895507812,other: 0.215 | appreciation: 0.202 | feedback: 0.186
+YT_0261,Why did the docker container exit with code 137 on my machine?,question,English,question,0.42117100954055786,question: 0.421 | feedback: 0.199 | other: 0.124
+YT_0262,टेलीग्राम लिंक बायो में है जल्दी जॉइन करो।,spam,Hindi,feedback,0.3045507073402405,feedback: 0.305 | resource_request: 0.199 | appreciation: 0.175
+YT_0263,"Bhai VS Code ka font size thoda bada rakho, phone pe bilkul nahi dikhta.",feedback,Hinglish,resource_request,0.21276473999023438,resource_request: 0.213 | feedback: 0.197 | question: 0.183
+YT_0264,कृपया हिंदी कैप्शन (Subtitles) भी जोड़ दें।,feedback,Hindi,feedback,0.30601829290390015,feedback: 0.306 | appreciation: 0.267 | question: 0.163
+YT_0265,First!,other,English,appreciation,0.22602581977844238,appreciation: 0.226 | other: 0.189 | feedback: 0.177
+YT_0266,bhai macbook m1 8gb pe chal jayega ye sab?,question,Hinglish,question,0.33568263053894043,question: 0.336 | feedback: 0.197 | resource_request: 0.152
+YT_0267,Complete playlist ka link pin kar do comments mein.,resource_request,Hinglish,feedback,0.3370426595211029,feedback: 0.337 | appreciation: 0.281 | question: 0.164
+YT_0268,ok,other,English,appreciation,0.23948393762111664,appreciation: 0.239 | feedback: 0.183 | question: 0.174
+YT_0269,भाई कोडिंग के लिए प्रैक्टिस शीट का लिंक मिल सकता है क्या?,resource_request,Hindi,resource_request,0.38837113976478577,resource_request: 0.388 | question: 0.280 | feedback: 0.147
+YT_0270,पहला कमेंट!,other,Hindi,appreciation,0.2533654570579529,appreciation: 0.253 | feedback: 0.204 | other: 0.203
+YT_0271,next time live coding dikhana bina cut kiye,feedback,Hinglish,feedback,0.2565302550792694,feedback: 0.257 | appreciation: 0.211 | question: 0.173
+YT_0272,kya isme multi-tenancy workspace level pe hai ya user level pe?,question,Hinglish,question,0.45061466097831726,question: 0.451 | feedback: 0.195 | appreciation: 0.177
+YT_0273,"Yaar tumhara samjhane ka tareeka next level hai, ek baar mein dimaag mein baith gaya.",appreciation,Hinglish,feedback,0.2691275477409363,feedback: 0.269 | appreciation: 0.223 | question: 0.181
+YT_0274,थोड़ा धीरे बोलो भैया,feedback,Hindi,appreciation,0.3126794993877411,appreciation: 0.313 | feedback: 0.187 | other: 0.184
+YT_0275,Maine ye video kal hi dekha tha.,other,Hinglish,feedback,0.33130785822868347,feedback: 0.331 | other: 0.158 | appreciation: 0.154
+YT_0276,वीडियो में टाइमस्टैम्प्स (Chapters) जोड़ देंगे तो बहुत आसानी होगी।,feedback,Hindi,feedback,0.29904705286026,feedback: 0.299 | spam: 0.209 | resource_request: 0.173
+YT_0277,Pure gold! Bookmarking this for future reference.,appreciation,English,appreciation,0.5945159792900085,appreciation: 0.595 | feedback: 0.171 | resource_request: 0.097
+YT_0278,दिल्ली से देख रहा हूं यह वीडियो।,other,Hindi,feedback,0.4029914438724518,feedback: 0.403 | other: 0.198 | question: 0.157
+YT_0279,"Bhai dil se shukriya, bahut help hui.",appreciation,Hinglish,appreciation,0.6529330611228943,appreciation: 0.653 | feedback: 0.118 | other: 0.079
+YT_0280,Best explanation of RAG pipeline in Hinglish!,appreciation,Hinglish,appreciation,0.342877596616745,appreciation: 0.343 | question: 0.219 | feedback: 0.205
+YT_0281,"अगली बार कोड एडिटर को थोड़ा ज़ूम इन कर लीजिए, मोबाइल पर साफ नहीं दिख रहा।",feedback,Hindi,feedback,0.24913270771503448,feedback: 0.249 | other: 0.233 | resource_request: 0.209
+YT_0282,"Love squinting at 4px font size on a 1080p screen, really trains my eyesight.",feedback,English,appreciation,0.3032630383968353,appreciation: 0.303 | feedback: 0.223 | other: 0.163
+YT_0283,Bhai 1 ghante ka video ek saath daalne se achha 3 parts mein daala karo.,feedback,Hinglish,feedback,0.3216755986213684,feedback: 0.322 | appreciation: 0.218 | question: 0.187
+YT_0284,Is there a written blog post version of this tutorial?,resource_request,English,question,0.30001017451286316,question: 0.300 | appreciation: 0.217 | feedback: 0.197
+YT_0285,फ्री क्रिप्टो सिग्नल के लिए अभी मेरे चैनल पर आएं।,spam,Hindi,feedback,0.3620089590549469,feedback: 0.362 | appreciation: 0.168 | question: 0.152
+YT_0286,part 2 when??,question,English,question,0.2796002924442291,question: 0.280 | feedback: 0.191 | appreciation: 0.185
+YT_0287,"बहुत ही उपयोगी जानकारी दी आपने, आभार।",appreciation,Hindi,appreciation,0.955329179763794,appreciation: 0.955 | feedback: 0.015 | question: 0.013
+YT_0288,sub to my channel pls i need 100 subs 🙏🙏🙏,spam,English,appreciation,0.4535761773586273,appreciation: 0.454 | feedback: 0.205 | other: 0.116
+YT_0289,"awaz thodi low h bro, mic paas rakho",feedback,Hinglish,feedback,0.23344723880290985,feedback: 0.233 | other: 0.213 | question: 0.169
+YT_0290,My laptop fan started sounding like a jet engine just watching this.,other,English,appreciation,0.36649301648139954,appreciation: 0.366 | feedback: 0.240 | question: 0.145
+YT_0291,Please add English subtitles/CC for non-native speakers.,feedback,English,feedback,0.29315420985221863,feedback: 0.293 | appreciation: 0.218 | question: 0.158
+YT_0292,mujhe kya main toh bas dekh rha hun,other,Hinglish,question,0.27088403701782227,question: 0.271 | other: 0.245 | feedback: 0.204
+YT_0293,"Super helpful video bhai, notes bhi bana liye saath-saath.",appreciation,Hinglish,feedback,0.43817663192749023,feedback: 0.438 | appreciation: 0.245 | resource_request: 0.133
+YT_0294,"Not bad at all, actually learned a neat trick with Pydantic here.",appreciation,English,appreciation,0.2897886633872986,appreciation: 0.290 | feedback: 0.260 | question: 0.184
+YT_0295,send the colab notebook link if u have one!,resource_request,English,resource_request,0.2982041835784912,resource_request: 0.298 | appreciation: 0.216 | feedback: 0.206
+YT_0296,"Small creator hun bhai, ek baar mera channel check kar lo please 🙏",spam,Hinglish,feedback,0.24472208321094513,feedback: 0.245 | other: 0.208 | question: 0.205
+YT_0297,bruh moment at 7:40 💀,other,English,feedback,0.20353329181671143,feedback: 0.204 | appreciation: 0.182 | other: 0.178
+YT_0298,एकदम मस्त समझाया भाई 🔥❤️,appreciation,Hindi,appreciation,0.35162439942359924,appreciation: 0.352 | question: 0.213 | feedback: 0.180
+YT_0299,Your cursor moves way too fast when switching between files.,feedback,English,feedback,0.21705253422260284,feedback: 0.217 | appreciation: 0.171 | other: 0.170
+YT_0300,bhai 1k subs karwa do bas,spam,Hinglish,appreciation,0.26345759630203247,appreciation: 0.263 | feedback: 0.207 | other: 0.171
+YT_0301,Bhai aapka college aur branch kaunsa tha?,question,Hinglish,question,0.42354515194892883,question: 0.424 | feedback: 0.176 | appreciation: 0.125
+YT_0302,"Bhai is level ka production-grade content free mein mil raha hai, unbelievable!",appreciation,Hinglish,appreciation,0.3271738886833191,appreciation: 0.327 | feedback: 0.235 | other: 0.167
+YT_0303,Where did you get those mock JSON files? Can you share them?,resource_request,English,question,0.3122767508029938,question: 0.312 | feedback: 0.214 | resource_request: 0.186
+YT_0304,"इतना लंबा कोड लिखने की क्या ज़रूरत थी, शॉर्टकट नहीं है कोई?",question,Hindi,question,0.3749234676361084,question: 0.375 | resource_request: 0.195 | other: 0.164
+YT_0305,"I usually skip 30-minute tutorials, but I watched every second of this one.",appreciation,English,feedback,0.2993083894252777,feedback: 0.299 | appreciation: 0.229 | question: 0.155
+YT_0306,"धन्यवाद भाई, आपने मेरी बहुत बड़ी समस्या हल कर दी।",appreciation,Hindi,appreciation,0.9286749362945557,appreciation: 0.929 | question: 0.034 | resource_request: 0.012
+YT_0307,Where can I download the dataset CSV used in this tutorial?,resource_request,English,question,0.26311057806015015,question: 0.263 | appreciation: 0.230 | resource_request: 0.210
+YT_0308,Does this work with Python 3.12 or do I need an older version?,question,English,question,0.3153586685657501,question: 0.315 | appreciation: 0.197 | feedback: 0.189
+YT_0309,"Maza aa gaya bro, pura end-to-end flow crystal clear ho gaya.",appreciation,Hinglish,appreciation,0.3086203932762146,appreciation: 0.309 | feedback: 0.252 | question: 0.236
+YT_0310,Notification squad where you at?,other,English,question,0.32416149973869324,question: 0.324 | appreciation: 0.202 | feedback: 0.181
+YT_0311,Would be awesome if you included a summary table at the end.,feedback,English,appreciation,0.2546338140964508,appreciation: 0.255 | feedback: 0.240 | question: 0.158
+YT_0312,weekend mood on ☕,other,Hinglish,feedback,0.223269984126091,feedback: 0.223 | appreciation: 0.204 | question: 0.172
+YT_0313,"Kamaal kar diya bhai, ekdum mast!",appreciation,Hinglish,appreciation,0.32794785499572754,appreciation: 0.328 | feedback: 0.196 | question: 0.170
+YT_0314,UI design aur backend architecture dono ekdum solid hain bro!,appreciation,Hinglish,appreciation,0.31622835993766785,appreciation: 0.316 | feedback: 0.237 | question: 0.237
+YT_0315,Bhai diagrams thode aur clear banao next time.,feedback,Hinglish,appreciation,0.24093592166900635,appreciation: 0.241 | feedback: 0.223 | question: 0.206
+YT_0316,क्या यह विंडोज 10 पर भी बिना किसी दिक्कत के चलेगा?,question,Hindi,question,0.3606512248516083,question: 0.361 | feedback: 0.199 | appreciation: 0.164
+YT_0317,"Oh great, another framework—how is this any different from plain LangChain?",question,English,appreciation,0.315498024225235,appreciation: 0.315 | question: 0.247 | feedback: 0.213
+YT_0318,Isme pgvector ki jagah ChromaDB use kar sakte hain kya?,question,Hinglish,question,0.2954907715320587,question: 0.295 | appreciation: 0.218 | feedback: 0.214
+YT_0319,"मैंने तीन दिन से इस बग को लेकर परेशान था, आज जाकर सॉल्व हुआ।",appreciation,Hindi,feedback,0.2777174413204193,feedback: 0.278 | question: 0.216 | appreciation: 0.173
+YT_0320,goat!! literally saved my hackathon project 😭❤️,appreciation,English,appreciation,0.3430795967578888,appreciation: 0.343 | feedback: 0.213 | question: 0.169
+YT_0321,"Wah bhai, itna chota font rakha hai ki microscope mangwana padega code padhne ke liye 😂",feedback,Hinglish,resource_request,0.31218647956848145,resource_request: 0.312 | question: 0.209 | feedback: 0.188
+YT_0322,Cheap web development aur college projects banwane ke liye DM karo.,spam,Hinglish,feedback,0.2714907228946686,feedback: 0.271 | appreciation: 0.208 | question: 0.185
+YT_0323,"Intro 3 minute ka tha bhai, thoda short rakho next time se.",feedback,Hinglish,other,0.2332582026720047,other: 0.233 | feedback: 0.220 | question: 0.183
+YT_0324,Buy real YouTube subscribers at 90% discount—link on my profile!,spam,English,feedback,0.30751144886016846,feedback: 0.308 | appreciation: 0.264 | question: 0.139
+YT_0325,पूरी प्लेलिस्ट का लिंक दे दीजिए ताकि शुरू से देख सकूं।,resource_request,Hindi,feedback,0.3645736575126648,feedback: 0.365 | resource_request: 0.217 | question: 0.179
+YT_0326,I hate how good this explanation is—now I have to refactor my whole repo lol,appreciation,English,feedback,0.22285912930965424,feedback: 0.223 | question: 0.205 | resource_request: 0.197
+YT_0327,"Came for Python, stayed for the chill background beats.",other,English,feedback,0.22316476702690125,feedback: 0.223 | resource_request: 0.184 | other: 0.183
+YT_0328,"आपके पढ़ाने का तरीका लाजवाब है, ऐसे ही वीडियो बनाते रहिए।",appreciation,Hindi,appreciation,0.35502445697784424,appreciation: 0.355 | feedback: 0.337 | question: 0.125
+YT_0329,Could you make a follow-up video showing how to test this with Playwright?,feedback,English,question,0.45097559690475464,question: 0.451 | feedback: 0.226 | appreciation: 0.140
+YT_0330,Could you share the Notion notes or architecture diagram PDF?,resource_request,English,question,0.3641403019428253,question: 0.364 | resource_request: 0.249 | appreciation: 0.182
+YT_0331,"Bhai 2 ghante se StackOverflow pe sar maar raha tha, tumhare 5 min ke video ne solve kar diya.",appreciation,Hinglish,feedback,0.299812376499176,feedback: 0.300 | question: 0.298 | appreciation: 0.160
+YT_0332,F R E E  G I F T  C A R D S  O N  M Y  P A G E  🚀💰🔥,spam,English,feedback,0.3544805347919464,feedback: 0.354 | resource_request: 0.198 | appreciation: 0.177
+YT_0333,इसमें पेड एपीआई लगी है या सब कुछ ओपन सोर्स है?,question,Hindi,question,0.3651139438152313,question: 0.365 | appreciation: 0.193 | feedback: 0.191
+YT_0334,"Pause at 05:12, that terminal error message is hilarious.",other,English,other,0.23728150129318237,other: 0.237 | feedback: 0.217 | question: 0.150
+YT_0335,Please share the complete requirements.txt with exact package versions.,resource_request,English,feedback,0.2418423593044281,feedback: 0.242 | resource_request: 0.227 | appreciation: 0.218
+YT_0336,Can you post the exact system prompt you used for the classifier?,resource_request,English,question,0.29512789845466614,question: 0.295 | appreciation: 0.233 | feedback: 0.199
+YT_0337,Free mein YouTube subscribers aur Instagram followers badhao—link in my bio!,spam,Hinglish,feedback,0.322933167219162,feedback: 0.323 | appreciation: 0.312 | question: 0.135
+YT_0338,Why am I getting a ModuleNotFoundError even after pip install?,question,English,question,0.38511744141578674,question: 0.385 | feedback: 0.206 | other: 0.154
+YT_0339,Please drop the GitHub repository link in the description!,resource_request,English,resource_request,0.26679864525794983,resource_request: 0.267 | feedback: 0.194 | other: 0.186
+YT_0340,"वाह भाई, मजा आ गया देखकर 🙌",appreciation,Hindi,appreciation,0.5050373077392578,appreciation: 0.505 | feedback: 0.176 | question: 0.122
+YT_0341,How does this code work?,question,English,question,0.349195659160614,question: 0.349 | feedback: 0.196 | appreciation: 0.156
+YT_0342,कोड कहां मिलेगा भाई?? डिस्क्रिप्शन तो खाली पड़ा है,resource_request,Hindi,other,0.29058143496513367,other: 0.291 | question: 0.264 | resource_request: 0.147
+YT_0343,अगला पार्ट कब तक आएगा भाई?,question,Hindi,question,0.38640594482421875,question: 0.386 | feedback: 0.267 | appreciation: 0.109
+YT_0344,Bhai log ek baar mera roast video dekho channel pe jaake 😂,spam,Hinglish,feedback,0.31309714913368225,feedback: 0.313 | other: 0.192 | question: 0.166
+YT_0345,sorce code pls?? 🙏🙏,resource_request,English,resource_request,0.23795169591903687,resource_request: 0.238 | question: 0.221 | appreciation: 0.171
+YT_0346,"पार्ट टाइम जॉब के लिए टेलीग्राम पर मैसेज करें, डेली पेमेंट।",spam,Hindi,feedback,0.36788275837898254,feedback: 0.368 | resource_request: 0.196 | appreciation: 0.183
+YT_0347,Who else is watching this in 2026? Like this comment so I can get 1000 subs!,spam,English,appreciation,0.2969112694263458,appreciation: 0.297 | question: 0.285 | feedback: 0.240
+YT_0348,Is Redis strictly necessary here or can I use in-memory caching for dev?,question,English,question,0.33489304780960083,question: 0.335 | feedback: 0.215 | appreciation: 0.166
+YT_0349,"I was in huge debt until I met Coach Sarah on Instagram, now I earn $800 daily!",spam,English,appreciation,0.304553747177124,appreciation: 0.305 | feedback: 0.206 | other: 0.152
+YT_0350,Is model ke trained weights HuggingFace pe upload kar do please.,resource_request,Hinglish,appreciation,0.2523542642593384,appreciation: 0.252 | question: 0.202 | resource_request: 0.199
+YT_0351,drop the wallpaper link too bro 👀,resource_request,English,other,0.21403397619724274,other: 0.214 | feedback: 0.177 | appreciation: 0.176
+YT_0352,1.5x speed pe sun raha hun.,other,Hinglish,feedback,0.2216147482395172,feedback: 0.222 | appreciation: 0.218 | question: 0.160
+YT_0353,"maja aaya bro, subscribed immediately!",appreciation,Hinglish,appreciation,0.4514663517475128,appreciation: 0.451 | feedback: 0.205 | question: 0.125
+YT_0354,bhai cheatsheet ka drive link pin kardo,resource_request,Hinglish,resource_request,0.383271723985672,resource_request: 0.383 | feedback: 0.157 | question: 0.130
+YT_0355,code bhejo bro,resource_request,Hinglish,resource_request,0.19763217866420746,resource_request: 0.198 | feedback: 0.184 | appreciation: 0.163
+YT_0356,"Bhai ye code kaam kaise kar raha hai, thoda detail mein samjhao?",question,Hinglish,question,0.4880810081958771,question: 0.488 | feedback: 0.171 | resource_request: 0.139
+YT_0357,2x स्पीड पर देख रहा हूं।,other,Hindi,feedback,0.2573462128639221,feedback: 0.257 | appreciation: 0.184 | question: 0.171
+YT_0358,बाद में देखने के लिए सेव कर लिया है।,other,Hindi,feedback,0.28293442726135254,feedback: 0.283 | other: 0.249 | resource_request: 0.152
+YT_0359,Anyone need cheap assignments or thesis writing? WhatsApp me now.,spam,English,question,0.3657940924167633,question: 0.366 | feedback: 0.224 | resource_request: 0.137
+YT_0360,प्रैक्टिस के लिए सवालों की लिस्ट दे दीजिए।,resource_request,Hindi,question,0.42211058735847473,question: 0.422 | feedback: 0.288 | appreciation: 0.121
+YT_0361,"In the next video, could you cover error handling and rate limiting in more depth?",feedback,English,question,0.45996198058128357,question: 0.460 | feedback: 0.252 | appreciation: 0.119
+YT_0362,Please avoid hardcoding API keys even in local demo videos—use env vars from minute one.,feedback,English,feedback,0.2655799388885498,feedback: 0.266 | other: 0.191 | question: 0.173
+YT_0363,सुबह-सुबह कोडिंग का माहौल बन गया।,other,Hindi,resource_request,0.21968477964401245,resource_request: 0.220 | feedback: 0.219 | question: 0.158
+YT_0364,Visit my channel for much better coding tutorials without boring intros.,spam,English,feedback,0.25806018710136414,feedback: 0.258 | appreciation: 0.231 | other: 0.208
+YT_0365,Can you upload the Postman collection for testing these endpoints?,resource_request,English,question,0.3231765627861023,question: 0.323 | feedback: 0.180 | resource_request: 0.180
+YT_0366,चाय पीते-पीते वीडियो देख रहा हूं।,other,Hindi,other,0.31979066133499146,other: 0.320 | feedback: 0.279 | question: 0.142
+YT_0367,"I made $4,500 in one week working from home! Message me on WhatsApp +1-555-0192.",spam,English,appreciation,0.29551392793655396,appreciation: 0.296 | feedback: 0.236 | other: 0.169
+YT_0368,"I love your content, but you rushed through the authentication flow.",feedback,English,appreciation,0.3782302737236023,appreciation: 0.378 | feedback: 0.199 | question: 0.168
+YT_0369,Abhi just office se aaya aur ye video khola.,other,Hinglish,feedback,0.2648461163043976,feedback: 0.265 | appreciation: 0.183 | other: 0.181
+YT_0370,Viral hone se pehle comment kar deta hun.,other,Hinglish,feedback,0.26752156019210815,feedback: 0.268 | question: 0.174 | other: 0.163
+YT_0371,chk my bio for free $$ 💰,spam,English,question,0.248250350356102,question: 0.248 | appreciation: 0.204 | feedback: 0.191
+YT_0372,Resume template ka link de sakte ho kya?,resource_request,Hinglish,question,0.26394400000572205,question: 0.264 | resource_request: 0.256 | appreciation: 0.226
+YT_0373,पीडीएफ भेज दो भैया,resource_request,Hindi,feedback,0.2569166123867035,feedback: 0.257 | appreciation: 0.249 | resource_request: 0.216
+YT_0374,404 sleep not found,other,English,other,0.20729364454746246,other: 0.207 | appreciation: 0.203 | feedback: 0.179
+YT_0375,Do you have a starter template repo so we don't have to set up boilerplate?,resource_request,English,question,0.2839892506599426,question: 0.284 | resource_request: 0.198 | feedback: 0.178
+YT_0376,Ghar baithe daily ₹3000-₹5000 kamane ke liye mere Telegram @earn_daily_ind pe DM karo.,spam,Hinglish,appreciation,0.32132688164711,appreciation: 0.321 | feedback: 0.302 | other: 0.124
+YT_0377,check my latest beat on my channel 🔥🔥💯,spam,English,appreciation,0.2800872325897217,appreciation: 0.280 | feedback: 0.238 | other: 0.178
+YT_0378,kab aayega next part bro??,question,Hinglish,question,0.3166302442550659,question: 0.317 | feedback: 0.238 | other: 0.149
+YT_0379,How do you handle token expiration when refreshing OAuth credentials?,question,English,question,0.35294288396835327,question: 0.353 | feedback: 0.253 | resource_request: 0.116
+YT_0380,"गाना ही सुना देते भाई, कोड समझाने की क्या ज़रूरत थी इतने तेज़ म्यूजिक में।",feedback,Hindi,question,0.32600367069244385,question: 0.326 | feedback: 0.243 | resource_request: 0.197
+YT_0381,Ye architecture diagram kaunse tool mein banaya hai?,question,Hinglish,question,0.4498389959335327,question: 0.450 | feedback: 0.202 | appreciation: 0.123
+YT_0382,Viewing this on 2x speed as usual.,other,English,appreciation,0.2797114849090576,appreciation: 0.280 | feedback: 0.230 | other: 0.161
+YT_0383,Bhai aapke Discord server ka invite link dena.,resource_request,Hinglish,appreciation,0.24727179110050201,appreciation: 0.247 | resource_request: 0.233 | feedback: 0.191
+YT_0384,हिंदी में इतनी एडवांस्ड कोडिंग सिखाने के लिए दिल से धन्यवाद।,appreciation,Hindi,appreciation,0.7925218939781189,appreciation: 0.793 | feedback: 0.072 | question: 0.054
+YT_0385,"White screen dekh ke aankhein dard karne lagti hain raat ko, dark theme use karo bhai.",feedback,Hinglish,feedback,0.31076815724372864,feedback: 0.311 | other: 0.283 | question: 0.198
+YT_0386,DM me on Telegram @crypto_king_signals for daily trading profits.,spam,English,appreciation,0.3031500577926636,appreciation: 0.303 | feedback: 0.275 | question: 0.156
+YT_0387,"Bhai mic mein thoda background noise aa raha hai, Krisp ya noise cancellation use karo.",feedback,Hinglish,feedback,0.3206503093242645,feedback: 0.321 | question: 0.165 | other: 0.165
+YT_0388,Coffee peete hue dekh raha hun.,other,Hinglish,feedback,0.22689984738826752,feedback: 0.227 | appreciation: 0.191 | other: 0.189
+YT_0389,क्या यह प्रोजेक्ट बिगिनर्स के लिए सही है या पहले बेसिक्स सीखना ज़रूरी है?,question,Hindi,question,0.38060462474823,question: 0.381 | feedback: 0.267 | appreciation: 0.141
+YT_0390,bro ye eror kyu aa rha h jabki maine same to same copy paste kiya h 😭😭,question,Hinglish,feedback,0.2551877796649933,feedback: 0.255 | question: 0.206 | other: 0.200
+YT_0391,"आपकी मेहनत साफ दिखती है इस वीडियो में, सलाम है।",appreciation,Hindi,appreciation,0.9785627722740173,appreciation: 0.979 | feedback: 0.008 | question: 0.006
+YT_0392,"लाइट मोड की जगह डार्क मोड इस्तेमाल करें, आंखों पर ज़ोर पड़ता है।",feedback,Hindi,other,0.3705277144908905,other: 0.371 | feedback: 0.224 | question: 0.144
+YT_0393,Saved to my study playlist.,other,English,appreciation,0.32870692014694214,appreciation: 0.329 | feedback: 0.242 | resource_request: 0.139
+YT_0394,लिंक दे दो भाई प्लीज 🙏,resource_request,Hindi,appreciation,0.32058703899383545,appreciation: 0.321 | feedback: 0.223 | resource_request: 0.182
+YT_0395,अगर सोर्स कोड भी दे देते तो वीडियो बनाने का मकसद पूरा हो जाता।,resource_request,Hindi,resource_request,0.32633665204048157,resource_request: 0.326 | feedback: 0.242 | appreciation: 0.205
+YT_0396,Bhai aapke tutorials dekh ke hi maine apna pehla AI agent banaya.,appreciation,Hinglish,feedback,0.3446519076824188,feedback: 0.345 | question: 0.256 | appreciation: 0.187
+YT_0397,"Clean code, zero fluff, straight to the point. Respect!",appreciation,English,appreciation,0.49593740701675415,appreciation: 0.496 | question: 0.146 | resource_request: 0.138
+YT_0398,Bhai source code ka GitHub link share kar do please!,resource_request,Hinglish,resource_request,0.3365741968154907,resource_request: 0.337 | feedback: 0.197 | appreciation: 0.194
+YT_0399,2026 में कौन-कौन देख रहा है हाज़िरी लगाओ!,other,Hindi,appreciation,0.6203471422195435,appreciation: 0.620 | question: 0.130 | feedback: 0.115
+YT_0400,mast video h bro 🔥,appreciation,Hinglish,feedback,0.27303454279899597,feedback: 0.273 | question: 0.181 | other: 0.170
+YT_0401,इस वीडियो के नोट्स और पीडीएफ (PDF) कहाँ से डाउनलोड करें?,resource_request,Hindi,resource_request,0.5347151756286621,resource_request: 0.535 | question: 0.222 | feedback: 0.145
+YT_0402,"बैकग्राउंड म्यूजिक की आवाज़ थोड़ी कम रखिए, आपकी आवाज़ दब रही है।",feedback,Hindi,other,0.28088775277137756,other: 0.281 | feedback: 0.231 | question: 0.156
+YT_0403,First comment bro!,other,Hinglish,appreciation,0.31697383522987366,appreciation: 0.317 | feedback: 0.191 | other: 0.171
+YT_0404,"Bhai itna fast typing kaise karte ho, keyboard kaunsa hai?",question,Hinglish,question,0.39023011922836304,question: 0.390 | feedback: 0.215 | resource_request: 0.136
+YT_0405,"No bakwas, seedha point pe baat—best tech channel on YouTube!",appreciation,Hinglish,appreciation,0.32342153787612915,appreciation: 0.323 | feedback: 0.226 | question: 0.172
+YT_0406,Please explain more slowly.,feedback,English,question,0.2037011831998825,question: 0.204 | other: 0.196 | feedback: 0.192
+YT_0407,Where can I get the SQL schema migration scripts?,resource_request,English,question,0.31696367263793945,question: 0.317 | feedback: 0.223 | resource_request: 0.147
+YT_0408,Watching from Berlin with my morning coffee ☕,other,English,feedback,0.254388689994812,feedback: 0.254 | other: 0.211 | appreciation: 0.200
+YT_0409,डेटासेट क्लीन करने में कितना टाइम लगा आपको?,question,Hindi,question,0.4521733224391937,question: 0.452 | feedback: 0.226 | other: 0.128
+YT_0410,आपकी वजह से मेरा कॉलेज प्रोजेक्ट समय पर पूरा हो गया।,appreciation,Hindi,appreciation,0.2886498272418976,appreciation: 0.289 | feedback: 0.266 | question: 0.177
+YT_0411,मैंने यह वीडियो कल देखा था।,other,Hindi,feedback,0.39289310574531555,feedback: 0.393 | other: 0.184 | question: 0.138
+YT_0412,font bada karo bhai,feedback,Hinglish,appreciation,0.26512885093688965,appreciation: 0.265 | feedback: 0.190 | question: 0.165
+YT_0413,फ्री में आईपीएल और नेटफ्लिक्स देखने के लिए मेरी प्रोफाइल पर जाएं।,spam,Hindi,feedback,0.4322322607040405,feedback: 0.432 | appreciation: 0.200 | other: 0.121
+YT_0414,Ye setup production mein deploy karne ke liye safe hai kya?,question,Hinglish,question,0.3992484509944916,question: 0.399 | feedback: 0.273 | appreciation: 0.107
+YT_0415,Does this actually scale in production or only on toy datasets?,question,English,question,0.40519216656684875,question: 0.405 | feedback: 0.177 | appreciation: 0.139
+YT_0416,"Background music mast tha bhai, bas beech-beech mein tumhari coding awaaz disturb kar rahi thi.",feedback,Hinglish,feedback,0.27491429448127747,feedback: 0.275 | question: 0.207 | resource_request: 0.198
+YT_0417,free fire diamond giveaway chal rha h mere channel pe jaldi aao 🔥,spam,Hinglish,appreciation,0.27728626132011414,appreciation: 0.277 | feedback: 0.231 | other: 0.161
+YT_0418,"आपको बहुत जल्द 1 मिलियन सब्सक्राइबर्स मिलने चाहिए, बेहतरीन कंटेंट!",appreciation,Hindi,appreciation,0.4684988856315613,appreciation: 0.468 | feedback: 0.239 | question: 0.133
+YT_0419,Love how you explain the 'why' behind every architectural decision.,appreciation,English,appreciation,0.6147335767745972,appreciation: 0.615 | feedback: 0.158 | question: 0.141
+YT_0420,"Video mein timestamps add kar do please, revision karne mein easy rahega.",feedback,Hinglish,feedback,0.37858614325523376,feedback: 0.379 | appreciation: 0.217 | question: 0.139
+YT_0421,Can you share the source code?,resource_request,English,question,0.3768296539783478,question: 0.377 | resource_request: 0.195 | appreciation: 0.167
+YT_0422,Could you share the deployment checklist PDF?,resource_request,English,question,0.2920585572719574,question: 0.292 | appreciation: 0.236 | resource_request: 0.188
+YT_0423,W tutorial 🔥🔥 no cap best dev channel,appreciation,English,appreciation,0.3482249677181244,appreciation: 0.348 | feedback: 0.195 | question: 0.159
+YT_0424,आपने स्क्रीन रिकॉर्डिंग के लिए कौन सा सॉफ्टवेयर इस्तेमाल किया है?,question,Hindi,question,0.45007991790771484,question: 0.450 | feedback: 0.214 | appreciation: 0.133
+YT_0425,Any chance you can share the benchmark spreadsheet?,resource_request,English,question,0.3069530725479126,question: 0.307 | appreciation: 0.233 | feedback: 0.199
+YT_0426,can i use sqlite instead of postgres for a small app?,question,English,question,0.2809317409992218,question: 0.281 | feedback: 0.201 | appreciation: 0.187
+YT_0427,Underrated gem! Aapke channel ko aur reach milni chahiye.,appreciation,Hinglish,feedback,0.27125099301338196,feedback: 0.271 | other: 0.252 | question: 0.173
+YT_0428,"speed 0.75x pe dekhna pad rha h bhai, thoda aaram se bolo 🙏",feedback,Hinglish,feedback,0.27771347761154175,feedback: 0.278 | other: 0.213 | question: 0.171
+YT_0429,आपके टेलीग्राम चैनल का लिंक क्या है?,resource_request,Hindi,question,0.5051358938217163,question: 0.505 | appreciation: 0.134 | resource_request: 0.121
+YT_0430,"कमाल का प्रोजेक्ट बनाया है भाई, देखकर मजा आ गया।",appreciation,Hindi,appreciation,0.6061263680458069,appreciation: 0.606 | feedback: 0.221 | question: 0.081
+YT_0431,"बहुत ही शानदार ट्यूटोरियल है, सब कुछ आसानी से समझ आ गया!",appreciation,Hindi,appreciation,0.41190722584724426,appreciation: 0.412 | question: 0.207 | feedback: 0.196
+YT_0432,वीडियो के शुरू में ही फाइनल आउटपुट दिखा दिया करें ताकि अंदाज़ा लग जाए।,feedback,Hindi,feedback,0.39265960454940796,feedback: 0.393 | appreciation: 0.155 | resource_request: 0.153
+YT_0433,Click the link in my bio to win a brand new iPhone 16 Pro Max today!,spam,English,appreciation,0.3113890588283539,appreciation: 0.311 | feedback: 0.234 | question: 0.184
+YT_0434,"Background music thoda kam kar do bro, voice clear nahi aa rahi.",feedback,Hinglish,feedback,0.238069549202919,feedback: 0.238 | other: 0.222 | question: 0.157
+YT_0435,ekdum kadak tutorial bro!,appreciation,Hinglish,appreciation,0.2671126425266266,appreciation: 0.267 | feedback: 0.213 | question: 0.193
+YT_0436,एपीआई की (API key) को सुरक्षित कैसे रखें ताकि कोई और इस्तेमाल न कर सके?,question,Hindi,question,0.3922346234321594,question: 0.392 | other: 0.217 | feedback: 0.194
+YT_0437,Your teaching style makes complex topics feel effortless.,appreciation,English,appreciation,0.31639838218688965,appreciation: 0.316 | feedback: 0.240 | question: 0.175
+YT_0438,bhai zoom in kr le pls kuch dikh hi nhi rha 😭,feedback,Hinglish,other,0.3280782103538513,other: 0.328 | feedback: 0.202 | question: 0.184
+YT_0439,सब फॉर सब (Sub4Sub)! आप मुझे सब्सक्राइब करो मैं तुरंत वापस करूंगा।,spam,Hindi,feedback,0.4779045879840851,feedback: 0.478 | appreciation: 0.176 | question: 0.139
+YT_0440,mera channel dekho ek baar plz,spam,Hinglish,appreciation,0.2707006633281708,appreciation: 0.271 | feedback: 0.215 | other: 0.164
+YT_0441,08:20 pe jo function likha hai uska return type kya hoga?,question,Hinglish,question,0.36469125747680664,question: 0.365 | feedback: 0.203 | appreciation: 0.180
+YT_0442,"डिस्क्रिप्शन वाला लिंक काम नहीं कर रहा है, नया लिंक दे दीजिए।",resource_request,Hindi,feedback,0.2503576874732971,feedback: 0.250 | other: 0.227 | appreciation: 0.156
+YT_0443,bro why is my terminal throwing cors eror when i followed exact steps?? 😭,question,English,question,0.37420397996902466,question: 0.374 | feedback: 0.220 | resource_request: 0.136
+YT_0444,Click my profile pic for free mobile recharge trick 2026!,spam,Hinglish,appreciation,0.24558842182159424,appreciation: 0.246 | feedback: 0.213 | question: 0.203
+YT_0445,bhai extension ka naam aur link bata do,resource_request,Hinglish,question,0.2410021424293518,question: 0.241 | appreciation: 0.234 | resource_request: 0.221
+YT_0446,😂😂😂,other,English,appreciation,0.21726052463054657,appreciation: 0.217 | feedback: 0.208 | other: 0.185
+YT_0447,Apni maa ki lambi umar ke liye is comment ko like karein aur mujhe subscribe karein!,spam,Hinglish,appreciation,0.5173147320747375,appreciation: 0.517 | feedback: 0.189 | question: 0.125
+YT_0448,Subscribe to my channel.,spam,English,appreciation,0.33088046312332153,appreciation: 0.331 | feedback: 0.226 | other: 0.159
+YT_0449,Why did you use async/await inside the useEffect hook here?,question,English,question,0.4113576114177704,question: 0.411 | feedback: 0.213 | appreciation: 0.154
+YT_0450,Iska time complexity O(n log n) hoga ya O(n^2)?,question,Hinglish,question,0.3482658565044403,question: 0.348 | appreciation: 0.225 | feedback: 0.193
+YT_0451,"मेरे लैपटॉप में यह एरर आ रहा है, इसे कैसे ठीक करूं?",question,Hindi,question,0.4277004599571228,question: 0.428 | feedback: 0.216 | other: 0.137
+YT_0452,Sub4Sub! Subscribe to me and I will sub back immediately with 3 accounts!,spam,English,appreciation,0.3467734754085541,appreciation: 0.347 | feedback: 0.276 | question: 0.159
+YT_0453,ज़बरदस्त वीडियो!,appreciation,Hindi,feedback,0.303970068693161,feedback: 0.304 | other: 0.204 | question: 0.170
+YT_0454,plz share pdf notes,resource_request,English,resource_request,0.42462071776390076,resource_request: 0.425 | appreciation: 0.166 | feedback: 0.136
+YT_0455,"Bhai thoda slowly explain karo, bahut fast pace chal raha hai.",feedback,Hinglish,other,0.2746393382549286,other: 0.275 | question: 0.230 | feedback: 0.163
+YT_0456,haha true 😂,other,Hinglish,appreciation,0.2336067408323288,appreciation: 0.234 | feedback: 0.181 | other: 0.181
+YT_0457,Watching this right before my technical interview—super helpful!,appreciation,English,appreciation,0.33539900183677673,appreciation: 0.335 | question: 0.268 | feedback: 0.216
+YT_0458,"Bhai kya zabardast explain kiya hai, dil khush ho gaya!",appreciation,Hinglish,appreciation,0.589788019657135,appreciation: 0.590 | question: 0.147 | feedback: 0.142
+YT_0459,बिना किसी इन्वेस्टमेंट के पैसे कमाने का आसान तरीका मेरी प्रोफाइल में है।,spam,Hindi,other,0.34757840633392334,other: 0.348 | appreciation: 0.154 | question: 0.148
+YT_0460,पटना से नमस्कार भाई।,other,Hindi,appreciation,0.25476449728012085,appreciation: 0.255 | feedback: 0.225 | other: 0.177
+YT_0461,The cat walking across the desk in the background stole the show.,other,English,feedback,0.3129841089248657,feedback: 0.313 | other: 0.189 | spam: 0.154
+YT_0462,लाजवाब काम किया है भाई।,appreciation,Hindi,appreciation,0.4799170196056366,appreciation: 0.480 | feedback: 0.197 | question: 0.136
+YT_0463,What happens if the YouTube API quota runs out mid-sync?,question,English,question,0.3981758654117584,question: 0.398 | feedback: 0.234 | other: 0.105
+YT_0464,YouTube algorithm randomly blessed my feed with this today.,other,English,appreciation,0.5221419334411621,appreciation: 0.522 | feedback: 0.184 | other: 0.096
+YT_0465,Next video mein error handling aur deployment bhi cover karna please.,feedback,Hinglish,feedback,0.4844977855682373,feedback: 0.484 | question: 0.230 | appreciation: 0.087
+YT_0466,यूट्यूब एल्गोरिदम आज मेहरबान हो गया।,other,Hindi,feedback,0.25642162561416626,feedback: 0.256 | appreciation: 0.183 | other: 0.169
+YT_0467,"ek number content bro, keep grinding 💪",appreciation,Hinglish,feedback,0.247970849275589,feedback: 0.248 | appreciation: 0.225 | question: 0.194
+YT_0468,hostel life aur raat ki coding,other,Hinglish,feedback,0.2481430619955063,feedback: 0.248 | appreciation: 0.211 | question: 0.203
+YT_0469,भाई वो चीटशीट भेज दो जो वीडियो में दिखाई थी।,resource_request,Hindi,feedback,0.4136483669281006,feedback: 0.414 | resource_request: 0.164 | question: 0.123
+YT_0470,Anyone watching this at 3 AM instead of sleeping?,other,English,question,0.3637062907218933,question: 0.364 | feedback: 0.184 | other: 0.168
+YT_0471,audio sync thoda off h 10 min ke baad,feedback,Hinglish,feedback,0.2427597939968109,feedback: 0.243 | appreciation: 0.205 | other: 0.164
+YT_0472,मेरे बायो में दिए गए लिंक पर क्लिक करें और मुफ्त रिचार्ज पाएं!,spam,Hindi,feedback,0.34367358684539795,feedback: 0.344 | resource_request: 0.233 | appreciation: 0.185
+YT_0473,same,other,English,appreciation,0.21975873410701752,appreciation: 0.220 | feedback: 0.190 | other: 0.166
+YT_0474,Finally someone who builds production-grade architecture instead of toy demos.,appreciation,English,feedback,0.22542107105255127,feedback: 0.225 | appreciation: 0.203 | question: 0.197
+YT_0475,Bhai mere channel ko bhi subscribe kar do please!,spam,Hinglish,appreciation,0.39887022972106934,appreciation: 0.399 | feedback: 0.210 | question: 0.158
+YT_0476,Who else is procrastinating on their actual work right now?,other,English,question,0.31672897934913635,question: 0.317 | other: 0.311 | feedback: 0.173
+YT_0477,Pune se kaun-kaun dekh raha hai ye video?,other,Hinglish,question,0.5063760876655579,question: 0.506 | feedback: 0.260 | other: 0.102
+YT_0478,"Waah bhai, bina database migration chalaye table kaise banega ye toh bata do?",question,Hinglish,question,0.4065767824649811,question: 0.407 | feedback: 0.190 | other: 0.141
+YT_0479,bg music hatao yaar,feedback,Hinglish,feedback,0.2087651789188385,feedback: 0.209 | appreciation: 0.193 | other: 0.175
+YT_0480,"जो प्रॉम्प्ट आपने चैटजीपीटी/जेमिनी में लिखा था, वो कमेंट में पेस्ट कर दीजिए।",resource_request,Hindi,feedback,0.2826980650424957,feedback: 0.283 | appreciation: 0.243 | question: 0.184
+YT_0481,is this still relevant in 2026 or has the api changed completly???,question,English,question,0.32245364785194397,question: 0.322 | feedback: 0.216 | appreciation: 0.180
+YT_0482,"Don't waste time here, my channel explains this in 2 minutes!",spam,English,question,0.28560516238212585,question: 0.286 | feedback: 0.202 | other: 0.201
+YT_0483,"At 04:15, where did the second parameter come from?",question,English,question,0.3213697075843811,question: 0.321 | feedback: 0.201 | appreciation: 0.198
+YT_0484,"Bhai aapne authentication wala part thoda rush kar diya, us pe separate video banao.",feedback,Hinglish,feedback,0.31037020683288574,feedback: 0.310 | question: 0.231 | resource_request: 0.148
+YT_0485,Support a struggling creator—drop a sub on my channel!,spam,English,feedback,0.3784593343734741,feedback: 0.378 | appreciation: 0.254 | other: 0.118
+YT_0486,"Sub4Sub aao bhai, 100% permanent sub milega.",spam,Hinglish,appreciation,0.287831574678421,appreciation: 0.288 | feedback: 0.247 | question: 0.190
+YT_0487,"Small YouTuber here! Please support my channel, I upload daily gaming videos.",spam,English,feedback,0.33506715297698975,feedback: 0.335 | appreciation: 0.331 | other: 0.138
+YT_0488,"मैं एक छोटा यूट्यूबर हूं, कृपया मेरे चैनल पर जाकर एक बार वीडियो देखें।",spam,Hindi,feedback,0.302123486995697,feedback: 0.302 | other: 0.282 | question: 0.148
+YT_0489,"दोस्तों मुझे भी सपोर्ट करो, मैं रोज़ वीडियो डालता हूं।",spam,Hindi,feedback,0.43347465991973877,feedback: 0.433 | appreciation: 0.243 | question: 0.114
+YT_0490,ये कौन सा फ़ॉन्ट है जो आपके एडिटर में दिख रहा है?,question,Hindi,appreciation,0.36140042543411255,appreciation: 0.361 | question: 0.280 | feedback: 0.140
+YT_0491,Bhopal se ram ram bhai.,other,Hinglish,appreciation,0.2370096892118454,appreciation: 0.237 | feedback: 0.205 | other: 0.195
+YT_0492,अगले वीडियो में लाइव डिप्लॉयमेंट भी करके दिखाइएगा।,feedback,Hindi,feedback,0.3465828597545624,feedback: 0.347 | appreciation: 0.170 | other: 0.137
+YT_0493,repo link??,resource_request,English,resource_request,0.2590200901031494,resource_request: 0.259 | question: 0.213 | appreciation: 0.188
+YT_0494,Kya bina OpenAI key ke sirf local LLM se ye chal sakta hai?,question,Hinglish,question,0.38771796226501465,question: 0.388 | feedback: 0.246 | resource_request: 0.127
+YT_0495,Check out my profile for free crypto signals and guaranteed 10x returns!,spam,English,appreciation,0.2804833948612213,appreciation: 0.280 | feedback: 0.242 | question: 0.168
+YT_0496,sub4sub anyone??,spam,English,question,0.30385828018188477,question: 0.304 | feedback: 0.191 | spam: 0.130
+YT_0497,वायरल होने से पहले ही मैं यहाँ आ गया था।,other,Hindi,other,0.23004141449928284,other: 0.230 | feedback: 0.209 | question: 0.199
+YT_0498,Bhai jo prompt template use kiya hai wo description mein daal do.,resource_request,Hinglish,question,0.2498619705438614,question: 0.250 | appreciation: 0.237 | feedback: 0.221
+YT_0499,"The lo-fi beat is so loud I barely heard the tutorial, great concert though!",feedback,English,feedback,0.25379452109336853,feedback: 0.254 | appreciation: 0.228 | question: 0.194
+YT_0500,Share the slides please! They summarize the whole workflow really well.,resource_request,English,appreciation,0.45612460374832153,appreciation: 0.456 | feedback: 0.200 | question: 0.149

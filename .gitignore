@@ -1,0 +1,60 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+apps/api/.env
+apps/web/.env*
+*.pem
+*.key
+
+# Python (apps/api & workers)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node / Next.js (apps/web)
+node_modules/
+.next/
+out/
+.vercel/
+.pnp
+.pnp.*
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local data / uploads / caches
+*.sqlite
+*.sqlite3
+*.db
+uploads/
+tmp/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# GitHub tooling runtime
+.github/modernize/

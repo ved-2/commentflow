@@ -1,0 +1,501 @@
+comment_id,comment_text,intent,language
+YT_0001,Underrated channel! You deserve way more subscribers for this quality.,appreciation,English
+YT_0002,bahut sahi samjhaya bhai,appreciation,Hinglish
+YT_0003,"link expire ho gya h bro, naya drive link share krdo",resource_request,Hinglish
+YT_0004,"Cursor highlight use karo recording mein, pata nahi chalta kahan click ho raha hai.",feedback,Hinglish
+YT_0005,वीडियो की क्वालिटी 1080p में अपलोड किया करें।,feedback,Hindi
+YT_0006,"100% working promo code on my channel, go claim before it expires!",spam,English
+YT_0007,कमेंट पढ़ने कौन आया है?,other,Hindi
+YT_0008,fix ur mic bro,feedback,English
+YT_0009,Docker compose file aur .env example share kar do bhai.,resource_request,Hinglish
+YT_0010,माइक ठीक करो भाई आवाज़ फट रही है।,feedback,Hindi
+YT_0011,नोटिफिकेशन आते ही तुरंत आ गया।,other,Hindi
+YT_0012,Can you drop the link to that VS Code extension you used?,resource_request,English
+YT_0013,04:45 pe piche jo poster laga hai wo mast hai.,other,Hinglish
+YT_0014,Skipping the most important config file was definitely a bold teaching choice.,feedback,English
+YT_0015,Hot singles in your area—click my profile link!,spam,English
+YT_0016,Chai aur coding—best combination!,other,Hinglish
+YT_0017,Instagram followers ₹99 mein 10k—abhi order karein!,spam,Hinglish
+YT_0018,"Best dev content on the internet right now, keep it up!",appreciation,English
+YT_0019,how much RAM do i need to run this localy without crashing?,question,English
+YT_0020,I've been stuck on pgvector indexing for three days and this solved it in 10 minutes.,appreciation,English
+YT_0021,क्या हम इसे बिना क्रेडिट कार्ड के फ्री टियर पर डिप्लॉय कर सकते हैं?,question,Hindi
+YT_0022,Here before this blows up!,other,English
+YT_0023,Earn money online without investment—check my pinned video.,spam,Hinglish
+YT_0024,ye dataset kaha se liya aapne training ke liye?,question,Hinglish
+YT_0025,Agar user ne sarcasm mein comment kiya toh model kaise samjhega?,question,Hinglish
+YT_0026,अरे वाह!,other,Hindi
+YT_0027,Are we supposed to just guess what environment variables go in .env?,question,English
+YT_0028,my brain hurts already lol,other,English
+YT_0029,"link in bio/desc is broken, can u reupload the zip file?",resource_request,English
+YT_0030,isme stripe ki jagah razorpay integrate kar sakte h kya?,question,Hinglish
+YT_0031,sub back krna bhai,spam,Hinglish
+YT_0032,Thoda real-world project example leke samjhao toh aur maza aayega.,feedback,Hinglish
+YT_0033,less talking more coding pls,feedback,English
+YT_0034,Where is the link to the research paper you mentioned at 02:10?,resource_request,English
+YT_0035,I watched this yesterday.,other,English
+YT_0036,सब्सक्राइब कर दो प्लीज 🙏,spam,Hindi
+YT_0037,"Mera naya gaming montage upload hua hai, channel pe jaake support dikhao!",spam,Hinglish
+YT_0038,gold tier content,appreciation,English
+YT_0039,ye tailwind v4 h ya v3?? mera config file hi nahi ban rha,question,Hinglish
+YT_0040,Bhai Figma design file share karoge kya practice ke liye?,resource_request,Hinglish
+YT_0041,नींद नहीं आ रही थी तो यही खोल लिया।,other,Hindi
+YT_0042,ठीक है भाई।,other,Hindi
+YT_0043,इस प्रोजेक्ट का आर्किटेक्चर डायग्राम शेयर कर दीजिए।,resource_request,Hindi
+YT_0044,बेस्ट कोडिंग चैनल ऑन यूट्यूब!,appreciation,Hindi
+YT_0045,Which embedding model gives better accuracy for multilingual text?,question,English
+YT_0046,"कृपया थोड़ा धीरे समझाइए, बहुत तेज़ बोल रहे हैं।",feedback,Hindi
+YT_0047,इस मॉडल की एक्यूरेसी कितनी आती है रियल डेटा पर?,question,Hindi
+YT_0048,क्या इसमें हिंदी कमेंट्स भी सही से क्लासिफाई हो जाएंगे?,question,Hindi
+YT_0049,Free Netflix aur Prime Video account chahiye toh meri profile check karo.,spam,Hinglish
+YT_0050,"Like if you love your mom, ignore if you hate her! Subscribe to me!",spam,English
+YT_0051,बहुत शुक्रिया सर 🙏,appreciation,Hindi
+YT_0052,"थोड़ा स्लो पढ़ाओ भाई, नोट्स बनाने का टाइम नहीं मिल रहा।",feedback,Hindi
+YT_0053,wait... how does that even compile without importing the type??,question,English
+YT_0054,bas yuhi dekh rha tha,other,Hinglish
+YT_0055,Bhai aapki energy aur clarity dono top class hain.,appreciation,Hinglish
+YT_0056,"Thanks a lot bro, interview mein exact yahi question pucha tha!",appreciation,Hinglish
+YT_0057,indore se kaun h?,other,Hinglish
+YT_0058,github repo dedo bhai jaldi,resource_request,Hinglish
+YT_0059,It would be great if you showed the final working demo at the very beginning of the video.,feedback,English
+YT_0060,"Content toh mast hai bhai, bas thoda audio level boost kar do.",feedback,Hinglish
+YT_0061,Free Netflix and Spotify premium accounts! Check my pinned post.,spam,English
+YT_0062,सस्ता लोन और क्रेडिट कार्ड बिना दस्तावेज़ के—अभी संपर्क करें।,spam,Hindi
+YT_0063,Itni clarity toh college ke professors bhi nahi dete jitni aapne di.,appreciation,Hinglish
+YT_0064,इतना छोटा फॉन्ट रखा है कि दूरबीन लेकर देखना पड़ रहा है कोड।,feedback,Hindi
+YT_0065,How does the router node decide between RAG and deterministic lookup?,question,English
+YT_0066,"Please share your .env.example file, I missed a couple of keys.",resource_request,English
+YT_0067,dataset kaha milega bro link dedo,resource_request,Hinglish
+YT_0068,Pura project zip karke bhej do bhai.,resource_request,Hinglish
+YT_0069,notes bhej do bhai insta ya telegram pe,resource_request,Hinglish
+YT_0070,"Bhai video mein bola tha description mein code milega, par wahan toh hawa hai 😂",resource_request,Hinglish
+YT_0071,bhai next video kab aayegi is series ki??,question,Hinglish
+YT_0072,The background music is a bit too loud compared to your voice.,feedback,English
+YT_0073,हर एक स्टेप को इतनी बारीकी से समझाने के लिए शुक्रिया।,appreciation,Hindi
+YT_0074,Great tutorial!,appreciation,English
+YT_0075,"Honestly, I came here expecting another clickbait video, glad I was wrong!",appreciation,English
+YT_0076,सस्ते दाम में यूट्यूब वॉचटाइम और फॉलोअर्स खरीदने के लिए संपर्क करें।,spam,Hindi
+YT_0077,Where do you configure the webhook secret in the Google Cloud console?,question,English
+YT_0078,free giveaway on my channel right now!!,spam,English
+YT_0079,"मेरा नया गाना आ गया है, मेरे चैनल पर जाकर ज़रूर सुनें!",spam,Hindi
+YT_0080,मेरे चैनल को भी सब्सक्राइब कर दीजिए।,spam,Hindi
+YT_0081,give repo link pls,resource_request,English
+YT_0082,Please speak a little louder and clearer during the diagram walkthrough.,feedback,English
+YT_0083,Subtitles on kar do bhai video pe.,feedback,Hinglish
+YT_0084,"Awesome work man, everything worked on the very first try!",appreciation,English
+YT_0085,bro code link pls 😭🙏 description mein nahi hai,resource_request,Hinglish
+YT_0086,SQL queries ki file share kar do please.,resource_request,Hinglish
+YT_0087,"Deprecated library version use mat karo bhai, latest docs follow karo.",feedback,Hinglish
+YT_0088,हाज़िरी लगाओ दोस्तों 🙋‍♂️,other,Hindi
+YT_0089,कृपया डिस्क्रिप्शन में गिटहब (GitHub) रिपॉजिटरी का लिंक दे दीजिए।,resource_request,Hindi
+YT_0090,Literally me trying to debug at 2 AM 😂,other,English
+YT_0091,Just putting this in my Watch Later playlist for the weekend.,other,English
+YT_0092,Really appreciate the honest trade-offs section at the end.,appreciation,English
+YT_0093,"need the prompt template rn, typing it from the screen is painful lol",resource_request,English
+YT_0094,"माइक की क्वालिटी थोड़ी सुधार लीजिए, हल्की सी गूंज आ रही है।",feedback,Hindi
+YT_0095,Contact Mr. Robert on Telegram for legit binary options recovery!,spam,English
+YT_0096,कैसे किया ये??,question,Hindi
+YT_0097,aaj light chali gayi thi isliye late dekha,other,Hinglish
+YT_0098,"Wait, why didn't you normalize the embeddings before cosine similarity?",question,English
+YT_0099,10/10 explanation brooo 🙌,appreciation,English
+YT_0100,क्या इसे मोबाइल से भी रन कर सकते हैं या पीसी चाहिए?,question,Hindi
+YT_0101,Bhai tumne kaunsa mic use kiya hai audio ke liye?,question,Hinglish
+YT_0102,"दिल जीत लिया भाई आपने, सुपर से भी ऊपर!",appreciation,Hindi
+YT_0103,"आपने बैकएंड और फ्रंटएंड को कैसे कनेक्ट किया, थोड़ा और समझाएंगे?",question,Hindi
+YT_0104,Ek baar apna VS Code settings.json share kar do bhai.,resource_request,Hinglish
+YT_0105,too fast bro slow down a lil bit 🙏,feedback,English
+YT_0106,ye kaunsa theme h vs code ka?,question,Hinglish
+YT_0107,I have an exam tomorrow and somehow I ended up watching coding videos.,other,English
+YT_0108,अगर डेटाबेस में डुप्लीकेट एंट्री आ जाए तो उसे कैसे हैंडल करेंगे?,question,Hindi
+YT_0109,भाई लोग प्लीज सपोर्ट करो मेरे चैनल को 🙏🙏,spam,Hindi
+YT_0110,Kitne comments per minute process kar sakta hai ye pipeline?,question,Hinglish
+YT_0111,Mera 4GB RAM wala laptop ye dekh ke rone laga hai 😭,other,Hinglish
+YT_0112,"100% genuine part-time work from home job, bio mein link hai.",spam,Hinglish
+YT_0113,"मेरा चैनल भी देख लो भाई, बहुत मेहनत करता हूं।",spam,Hindi
+YT_0114,"Support small YouTubers guys, sub to me!",spam,Hinglish
+YT_0115,Can you share the playlist for the full series?,resource_request,English
+YT_0116,What is the time complexity of this approach compared to using a hash map?,question,English
+YT_0117,सोर्स कोड का ज़िप फाइल ड्राइव पर अपलोड कर दीजिए प्लीज।,resource_request,Hindi
+YT_0118,टेलीग्राम पर जुड़ें और हर दिन ट्रेडिंग से पक्का मुनाफा कमाएं @trade_guru,spam,Hindi
+YT_0119,"Docker compose up karne par port 5432 already in use bol raha hai, kaise fix karun?",question,Hinglish
+YT_0120,Raat ke 3 baje kaun-kaun coding kar raha hai attendance lagao!,other,Hinglish
+YT_0121,Thank you for always keeping your tutorials up to date.,appreciation,English
+YT_0122,भाई इस प्रेजेंटेशन की स्लाइड्स टेलीग्राम पर डाल देना।,resource_request,Hindi
+YT_0123,"आपने जो डेटासेट इस्तेमाल किया है, उसका लिंक शेयर कर दें।",resource_request,Hindi
+YT_0124,Try lowering the fan noise in the background next time.,feedback,English
+YT_0125,"Bhai mere channel pe giveaway hai, participate karo!",spam,Hinglish
+YT_0126,फ्री रिचार्ज ट्रिक मेरे चैनल पर है।,spam,Hindi
+YT_0127,Kal semester exam hai aur main yahan YouTube pe baitha hun 😂,other,Hinglish
+YT_0128,gajab ka content h yaar ❤️,appreciation,Hinglish
+YT_0129,Is pgvector faster than Pinecone for datasets under 1 million rows?,question,English
+YT_0130,"बिना किसी फालतू बात के सीधे काम की चीज सिखाई, बहुत बढ़िया!",appreciation,Hindi
+YT_0131,आज संडे है।,other,Hindi
+YT_0132,"Fantastic video, liked and shared with my team!",appreciation,English
+YT_0133,I'd love to try this out if you ever decide to share the code with us mortals.,resource_request,English
+YT_0134,"Bahut badhiya kaam kar rahe ho bhai, full support!",appreciation,Hinglish
+YT_0135,attendance lagao guys 👇,other,Hinglish
+YT_0136,"Respect bhai, har ek edge case cover kiya hai aapne.",appreciation,Hinglish
+YT_0137,Can someone explain line 42? I'm completely lost on the recursion part.,question,English
+YT_0138,dm on insta for paid promotion,spam,Hinglish
+YT_0139,"Bhai mere system mein pip install karne par dependency conflict aa raha hai, kya karun?",question,Hinglish
+YT_0140,भाई फ्री में होस्टिंग कहां मिलेगी इसके लिए?,question,Hindi
+YT_0141,thx bro u r a lifesaver 🙏,appreciation,English
+YT_0142,सुपर वीडियो भैया ❤️,appreciation,Hindi
+YT_0143,bro zoom in pls i cant see a single line on my phone 😭,feedback,English
+YT_0144,sheeeesh that architecture diagram is clean af,appreciation,English
+YT_0145,"Yaar starter repo ka link de do, setup karne mein bahut time ja raha hai.",resource_request,Hinglish
+YT_0146,I remember watching your older tutorials back in 2023!,other,English
+YT_0147,"वीडियो बहुत अच्छा है, बस आवाज़ थोड़ी धीमी है।",feedback,Hindi
+YT_0148,क्या इसके लिए जीपीयू (GPU) होना ज़रूरी है?,question,Hindi
+YT_0149,Roadmap PDF ka link kahan milega bhai?,resource_request,Hinglish
+YT_0150,Adding YouTube chapters/timestamps would make this 30-minute video much easier to navigate.,feedback,English
+YT_0151,Great job covering edge cases like rate limits and retries.,appreciation,English
+YT_0152,Notification aate hi click kar diya.,other,Hinglish
+YT_0153,same pinch bro 😂,other,Hinglish
+YT_0154,Your mic has a slight echo in this recording; a pop filter or noise gate would help.,feedback,English
+YT_0155,कृपया डॉकर फाइल और सेटअप गाइड शेयर करें।,resource_request,Hindi
+YT_0156,Bro dataset ka CSV file Telegram pe upload kar dena.,resource_request,Hinglish
+YT_0157,zoom in plz,feedback,English
+YT_0158,watching during my lunch break 🥪,other,English
+YT_0159,Kya ye free tier Gemini API limit mein chal jayega?,question,Hinglish
+YT_0160,The neo-brutalist UI looks so crisp and refreshing compared to generic dashboards.,appreciation,English
+YT_0161,bhai main toh bas comment section padhne aaya hun 😂,other,Hinglish
+YT_0162,"audio is super low on the left channel only, pls fix mic",feedback,English
+YT_0163,"Get cheap SMM panel followers, likes, and watch hours—visit boostfast[.]xyz",spam,English
+YT_0164,You skipped the database migration step a bit too fast for beginners.,feedback,English
+YT_0165,"आपने डेटाबेस वाला हिस्सा बहुत जल्दी खत्म कर दिया, थोड़ा और समझाना चाहिए था।",feedback,Hindi
+YT_0166,हर स्टेप को थोड़ा और विस्तार से बताएं।,feedback,Hindi
+YT_0167,"1000 सब्सक्राइबर्स पूरे करवा दो दोस्तों, मेरा चैनल चेक करो।",spam,Hindi
+YT_0168,op bhai op 🔥🔥🔥,appreciation,Hinglish
+YT_0169,क्या बिना कोडिंग बैकग्राउंड वाले भी इसे समझ सकते हैं?,question,Hindi
+YT_0170,Try not to use deprecated syntax from older library versions.,feedback,English
+YT_0171,Mock data JSON file share kar do testing ke liye.,resource_request,Hinglish
+YT_0172,Bhai interview questions ki sheet share kar do.,resource_request,Hinglish
+YT_0173,work from home daily payout msg me,spam,Hinglish
+YT_0174,Could you provide the Docker Compose file for PostgreSQL + pgvector?,resource_request,English
+YT_0175,Bhai frontend aur backend ek hi repo mein rakhna better hai ya alag-alag?,question,Hinglish
+YT_0176,Would be nice if the description actually had the promised GitHub link...,resource_request,English
+YT_0177,early gang 👀,other,English
+YT_0178,रात के 2 बजे कौन-कौन यह वीडियो देख रहा है?,other,Hindi
+YT_0179,कृपया इस टॉपिक पर एक और डिटेल वीडियो बनाइए।,feedback,Hindi
+YT_0180,add timestamps next time 🙏,feedback,English
+YT_0181,"Watch later mein daal diya hai, weekend pe dekhunga.",other,Hinglish
+YT_0182,Does this tutorial cover unit testing with pytest as well?,question,English
+YT_0183,जय हिंद 🇮🇳,other,Hindi
+YT_0184,"शुरुआत का इंट्रो थोड़ा लंबा हो गया, सीधे टॉपिक पर आना बेहतर रहेगा।",feedback,Hindi
+YT_0185,🔥🔥,other,English
+YT_0186,"Shuru mein laga tha thoda tough hoga, par aapne bahut easy bana diya.",appreciation,Hinglish
+YT_0187,legend ho bhai aap 🙏❤️,appreciation,Hinglish
+YT_0188,2026 squad present!,other,Hinglish
+YT_0189,2026 anyone?,other,English
+YT_0190,"Guys maine bhi is topic pe ek short video banaya hai, mere channel pe jaake dekho!",spam,Hinglish
+YT_0191,Is video ke handwritten notes ya PDF mil sakte hain kya?,resource_request,Hinglish
+YT_0192,अगर आप अपनी माँ से प्यार करते हैं तो मेरे चैनल को सब्सक्राइब करें।,spam,Hindi
+YT_0193,bhai pdf dedo pls,resource_request,Hinglish
+YT_0194,Bhai Postman collection export karke drive link de do.,resource_request,Hinglish
+YT_0195,How many hours did it take you to build this full-stack project?,question,English
+YT_0196,Bhai JWT token localStorage mein store karna safe rehta hai kya?,question,Hinglish
+YT_0197,"यह वीडियो मेरे इंटरव्यू की तैयारी के लिए बहुत काम आया, शुक्रिया!",appreciation,Hindi
+YT_0198,so clean!!,appreciation,English
+YT_0199,This is hands down the clearest explanation of LangGraph I have seen on YouTube.,appreciation,English
+YT_0200,Telegram join karo free stock market calls ke liye!,spam,Hinglish
+YT_0201,thnx bhaijaan 🙏,appreciation,Hinglish
+YT_0202,मेरा लैपटॉप तो यह कोड सुनकर ही हैंग हो गया 😂,other,Hindi
+YT_0203,Can you send the link to your Discord server?,resource_request,English
+YT_0204,इस सॉफ्टवेयर का डाउनलोड लिंक कहां मिलेगा?,resource_request,Hindi
+YT_0205,मेरी प्रोफाइल चेक करो फ्री गिफ्ट के लिए।,spam,Hindi
+YT_0206,"Wait so if confidence < 0.7 it goes to human review, what if it's 0.70 exact?",question,English
+YT_0207,"bhai kya hi video banayi h, goosebumps aa gye 🙌",appreciation,Hinglish
+YT_0208,"Thank you so much bhai, mera hackathon project bach gaya is video ki wajah se!",appreciation,Hinglish
+YT_0209,The white background in your slides is blinding when watching at night—dark mode please!,feedback,English
+YT_0210,इसमें कितने दिन लगेंगे सीखने में?,question,Hindi
+YT_0211,Is research paper ka link mil jayega kya jo aapne dikhaya?,resource_request,Hinglish
+YT_0212,ज़ूम करो भाई दिख नहीं रहा,feedback,Hindi
+YT_0213,घर बैठे रोज़ाना ₹5000 कमाने के लिए मेरे व्हाट्सएप नंबर पर मैसेज करें।,spam,Hindi
+YT_0214,You just earned a loyal subscriber. Brilliant breakdown!,appreciation,English
+YT_0215,"insane value for free, tysm!!",appreciation,English
+YT_0216,bhai explanation achha h par video editing thodi aur crisp ho sakti h,feedback,Hinglish
+YT_0217,Tap my profile picture for free Robux and V-Bucks generator!,spam,English
+YT_0218,Earn passive income effortlessly! Ask me how in the replies.,spam,English
+YT_0219,क्या आप इस प्रोजेक्ट का सोर्स कोड शेयर कर सकते हैं?,resource_request,Hindi
+YT_0220,Is project ko resume mein daal sakte hain kya placements ke liye?,question,Hinglish
+YT_0221,colab link share kardo bhai,resource_request,Hinglish
+YT_0222,Maybe split 1-hour mega tutorials into 15-minute focused parts.,feedback,English
+YT_0223,कल मेरा एग्जाम है और मैं अभी यूट्यूब चला रहा हूं।,other,Hindi
+YT_0224,Should I learn FastAPI or Django first if I already know basic Python?,question,English
+YT_0225,कृपया रिक्वायरमेंट्स फाइल (requirements.txt) भी दे दें।,resource_request,Hindi
+YT_0226,"Mujhe support karo dosto, main bhi coding videos dalta hun.",spam,Hinglish
+YT_0227,YouTube algorithm ne aaj sahi recommendation diya hai.,other,Hinglish
+YT_0228,कोड लिंक प्लीज,resource_request,Hindi
+YT_0229,Looking for remote data entry jobs paying $50/hr? Check my bio.,spam,English
+YT_0230,"आवाज़ बहुत कम आ रही है भाई, वॉल्यूम बढ़ाओ थोड़ा।",feedback,Hindi
+YT_0231,यह कोड कैसे काम करता है?,question,Hindi
+YT_0232,Hello from Canada!,other,English
+YT_0233,"Your pacing, visuals, and code structure are top-notch. Subscribed!",appreciation,English
+YT_0234,Ye sirf English comments pe chalta hai ya Hinglish bhi handle karta hai?,question,Hinglish
+YT_0235,Thank you so much! You saved me hours of debugging today.,appreciation,English
+YT_0236,wat library is that at 2:11?,question,English
+YT_0237,Link to the Figma UI kit please!,resource_request,English
+YT_0238,Crypto aur binary trading se daily profit kamane ke liye WhatsApp karo +91-9876500000.,spam,Hinglish
+YT_0239,sub krdo bhai 500 hone wale h pls 😭🙏,spam,Hinglish
+YT_0240,Could you zoom in on the code editor next time? It's hard to read on mobile.,feedback,English
+YT_0241,bro drop the github link asap 🔥,resource_request,English
+YT_0242,This series has taught me more than my entire semester course.,appreciation,English
+YT_0243,यूट्यूब पर इतना साफ और सटीक एक्सप्लेनेशन पहली बार देखा है।,appreciation,Hindi
+YT_0244,Can we deploy this directly to Vercel without a custom backend?,question,English
+YT_0245,"Great topic, though the intro dragged on for almost 4 minutes before any coding started.",feedback,English
+YT_0246,What VS Code theme and font are you using in this video?,question,English
+YT_0247,free ipl match app link in my profile,spam,Hinglish
+YT_0248,i also make tech videos pls visit my page,spam,English
+YT_0249,Huge thanks from Brazil! Your videos helped me land my first backend role.,appreciation,English
+YT_0250,भाई ये लोकलहोस्ट पर चल रहा है पर सर्वर पर फेल क्यों हो रहा है?? 😭,question,Hindi
+YT_0251,वीडियो में 6:30 पर आपने कौन सी लाइब्रेरी इम्पोर्ट की है?,question,Hindi
+YT_0252,"पहले लगा था बोरिंग होगा, पर पूरा वीडियो देखने के बाद बहुत कुछ सीखने को मिला।",appreciation,Hindi
+YT_0253,Testing my new mechanical keyboard while watching this.,other,English
+YT_0254,anyone know y my localhost:3000 is blank after npm run dev?? pls help,question,English
+YT_0255,"बहुत बढ़िया भैया, ऐसे ही आगे बढ़ते रहो।",appreciation,Hindi
+YT_0256,Yaar ye async task Celery se hi karna zaroori hai ya BackgroundTasks se ho jayega?,question,Hinglish
+YT_0257,Aaj Sunday hai toh pura din yahi chalega.,other,Hinglish
+YT_0258,how u get that clean terminal prompt?? looks sick 🔥,question,English
+YT_0259,"Pehle final demo dikha diya karo video ke start mein, interest bana rehta hai.",feedback,Hinglish
+YT_0260,thoda slow bolo bro,feedback,Hinglish
+YT_0261,Why did the docker container exit with code 137 on my machine?,question,English
+YT_0262,टेलीग्राम लिंक बायो में है जल्दी जॉइन करो।,spam,Hindi
+YT_0263,"Bhai VS Code ka font size thoda bada rakho, phone pe bilkul nahi dikhta.",feedback,Hinglish
+YT_0264,कृपया हिंदी कैप्शन (Subtitles) भी जोड़ दें।,feedback,Hindi
+YT_0265,First!,other,English
+YT_0266,bhai macbook m1 8gb pe chal jayega ye sab?,question,Hinglish
+YT_0267,Complete playlist ka link pin kar do comments mein.,resource_request,Hinglish
+YT_0268,ok,other,English
+YT_0269,भाई कोडिंग के लिए प्रैक्टिस शीट का लिंक मिल सकता है क्या?,resource_request,Hindi
+YT_0270,पहला कमेंट!,other,Hindi
+YT_0271,next time live coding dikhana bina cut kiye,feedback,Hinglish
+YT_0272,kya isme multi-tenancy workspace level pe hai ya user level pe?,question,Hinglish
+YT_0273,"Yaar tumhara samjhane ka tareeka next level hai, ek baar mein dimaag mein baith gaya.",appreciation,Hinglish
+YT_0274,थोड़ा धीरे बोलो भैया,feedback,Hindi
+YT_0275,Maine ye video kal hi dekha tha.,other,Hinglish
+YT_0276,वीडियो में टाइमस्टैम्प्स (Chapters) जोड़ देंगे तो बहुत आसानी होगी।,feedback,Hindi
+YT_0277,Pure gold! Bookmarking this for future reference.,appreciation,English
+YT_0278,दिल्ली से देख रहा हूं यह वीडियो।,other,Hindi
+YT_0279,"Bhai dil se shukriya, bahut help hui.",appreciation,Hinglish
+YT_0280,Best explanation of RAG pipeline in Hinglish!,appreciation,Hinglish
+YT_0281,"अगली बार कोड एडिटर को थोड़ा ज़ूम इन कर लीजिए, मोबाइल पर साफ नहीं दिख रहा।",feedback,Hindi
+YT_0282,"Love squinting at 4px font size on a 1080p screen, really trains my eyesight.",feedback,English
+YT_0283,Bhai 1 ghante ka video ek saath daalne se achha 3 parts mein daala karo.,feedback,Hinglish
+YT_0284,Is there a written blog post version of this tutorial?,resource_request,English
+YT_0285,फ्री क्रिप्टो सिग्नल के लिए अभी मेरे चैनल पर आएं।,spam,Hindi
+YT_0286,part 2 when??,question,English
+YT_0287,"बहुत ही उपयोगी जानकारी दी आपने, आभार।",appreciation,Hindi
+YT_0288,sub to my channel pls i need 100 subs 🙏🙏🙏,spam,English
+YT_0289,"awaz thodi low h bro, mic paas rakho",feedback,Hinglish
+YT_0290,My laptop fan started sounding like a jet engine just watching this.,other,English
+YT_0291,Please add English subtitles/CC for non-native speakers.,feedback,English
+YT_0292,mujhe kya main toh bas dekh rha hun,other,Hinglish
+YT_0293,"Super helpful video bhai, notes bhi bana liye saath-saath.",appreciation,Hinglish
+YT_0294,"Not bad at all, actually learned a neat trick with Pydantic here.",appreciation,English
+YT_0295,send the colab notebook link if u have one!,resource_request,English
+YT_0296,"Small creator hun bhai, ek baar mera channel check kar lo please 🙏",spam,Hinglish
+YT_0297,bruh moment at 7:40 💀,other,English
+YT_0298,एकदम मस्त समझाया भाई 🔥❤️,appreciation,Hindi
+YT_0299,Your cursor moves way too fast when switching between files.,feedback,English
+YT_0300,bhai 1k subs karwa do bas,spam,Hinglish
+YT_0301,Bhai aapka college aur branch kaunsa tha?,question,Hinglish
+YT_0302,"Bhai is level ka production-grade content free mein mil raha hai, unbelievable!",appreciation,Hinglish
+YT_0303,Where did you get those mock JSON files? Can you share them?,resource_request,English
+YT_0304,"इतना लंबा कोड लिखने की क्या ज़रूरत थी, शॉर्टकट नहीं है कोई?",question,Hindi
+YT_0305,"I usually skip 30-minute tutorials, but I watched every second of this one.",appreciation,English
+YT_0306,"धन्यवाद भाई, आपने मेरी बहुत बड़ी समस्या हल कर दी।",appreciation,Hindi
+YT_0307,Where can I download the dataset CSV used in this tutorial?,resource_request,English
+YT_0308,Does this work with Python 3.12 or do I need an older version?,question,English
+YT_0309,"Maza aa gaya bro, pura end-to-end flow crystal clear ho gaya.",appreciation,Hinglish
+YT_0310,Notification squad where you at?,other,English
+YT_0311,Would be awesome if you included a summary table at the end.,feedback,English
+YT_0312,weekend mood on ☕,other,Hinglish
+YT_0313,"Kamaal kar diya bhai, ekdum mast!",appreciation,Hinglish
+YT_0314,UI design aur backend architecture dono ekdum solid hain bro!,appreciation,Hinglish
+YT_0315,Bhai diagrams thode aur clear banao next time.,feedback,Hinglish
+YT_0316,क्या यह विंडोज 10 पर भी बिना किसी दिक्कत के चलेगा?,question,Hindi
+YT_0317,"Oh great, another framework—how is this any different from plain LangChain?",question,English
+YT_0318,Isme pgvector ki jagah ChromaDB use kar sakte hain kya?,question,Hinglish
+YT_0319,"मैंने तीन दिन से इस बग को लेकर परेशान था, आज जाकर सॉल्व हुआ।",appreciation,Hindi
+YT_0320,goat!! literally saved my hackathon project 😭❤️,appreciation,English
+YT_0321,"Wah bhai, itna chota font rakha hai ki microscope mangwana padega code padhne ke liye 😂",feedback,Hinglish
+YT_0322,Cheap web development aur college projects banwane ke liye DM karo.,spam,Hinglish
+YT_0323,"Intro 3 minute ka tha bhai, thoda short rakho next time se.",feedback,Hinglish
+YT_0324,Buy real YouTube subscribers at 90% discount—link on my profile!,spam,English
+YT_0325,पूरी प्लेलिस्ट का लिंक दे दीजिए ताकि शुरू से देख सकूं।,resource_request,Hindi
+YT_0326,I hate how good this explanation is—now I have to refactor my whole repo lol,appreciation,English
+YT_0327,"Came for Python, stayed for the chill background beats.",other,English
+YT_0328,"आपके पढ़ाने का तरीका लाजवाब है, ऐसे ही वीडियो बनाते रहिए।",appreciation,Hindi
+YT_0329,Could you make a follow-up video showing how to test this with Playwright?,feedback,English
+YT_0330,Could you share the Notion notes or architecture diagram PDF?,resource_request,English
+YT_0331,"Bhai 2 ghante se StackOverflow pe sar maar raha tha, tumhare 5 min ke video ne solve kar diya.",appreciation,Hinglish
+YT_0332,F R E E  G I F T  C A R D S  O N  M Y  P A G E  🚀💰🔥,spam,English
+YT_0333,इसमें पेड एपीआई लगी है या सब कुछ ओपन सोर्स है?,question,Hindi
+YT_0334,"Pause at 05:12, that terminal error message is hilarious.",other,English
+YT_0335,Please share the complete requirements.txt with exact package versions.,resource_request,English
+YT_0336,Can you post the exact system prompt you used for the classifier?,resource_request,English
+YT_0337,Free mein YouTube subscribers aur Instagram followers badhao—link in my bio!,spam,Hinglish
+YT_0338,Why am I getting a ModuleNotFoundError even after pip install?,question,English
+YT_0339,Please drop the GitHub repository link in the description!,resource_request,English
+YT_0340,"वाह भाई, मजा आ गया देखकर 🙌",appreciation,Hindi
+YT_0341,How does this code work?,question,English
+YT_0342,कोड कहां मिलेगा भाई?? डिस्क्रिप्शन तो खाली पड़ा है,resource_request,Hindi
+YT_0343,अगला पार्ट कब तक आएगा भाई?,question,Hindi
+YT_0344,Bhai log ek baar mera roast video dekho channel pe jaake 😂,spam,Hinglish
+YT_0345,sorce code pls?? 🙏🙏,resource_request,English
+YT_0346,"पार्ट टाइम जॉब के लिए टेलीग्राम पर मैसेज करें, डेली पेमेंट।",spam,Hindi
+YT_0347,Who else is watching this in 2026? Like this comment so I can get 1000 subs!,spam,English
+YT_0348,Is Redis strictly necessary here or can I use in-memory caching for dev?,question,English
+YT_0349,"I was in huge debt until I met Coach Sarah on Instagram, now I earn $800 daily!",spam,English
+YT_0350,Is model ke trained weights HuggingFace pe upload kar do please.,resource_request,Hinglish
+YT_0351,drop the wallpaper link too bro 👀,resource_request,English
+YT_0352,1.5x speed pe sun raha hun.,other,Hinglish
+YT_0353,"maja aaya bro, subscribed immediately!",appreciation,Hinglish
+YT_0354,bhai cheatsheet ka drive link pin kardo,resource_request,Hinglish
+YT_0355,code bhejo bro,resource_request,Hinglish
+YT_0356,"Bhai ye code kaam kaise kar raha hai, thoda detail mein samjhao?",question,Hinglish
+YT_0357,2x स्पीड पर देख रहा हूं।,other,Hindi
+YT_0358,बाद में देखने के लिए सेव कर लिया है।,other,Hindi
+YT_0359,Anyone need cheap assignments or thesis writing? WhatsApp me now.,spam,English
+YT_0360,प्रैक्टिस के लिए सवालों की लिस्ट दे दीजिए।,resource_request,Hindi
+YT_0361,"In the next video, could you cover error handling and rate limiting in more depth?",feedback,English
+YT_0362,Please avoid hardcoding API keys even in local demo videos—use env vars from minute one.,feedback,English
+YT_0363,सुबह-सुबह कोडिंग का माहौल बन गया।,other,Hindi
+YT_0364,Visit my channel for much better coding tutorials without boring intros.,spam,English
+YT_0365,Can you upload the Postman collection for testing these endpoints?,resource_request,English
+YT_0366,चाय पीते-पीते वीडियो देख रहा हूं।,other,Hindi
+YT_0367,"I made $4,500 in one week working from home! Message me on WhatsApp +1-555-0192.",spam,English
+YT_0368,"I love your content, but you rushed through the authentication flow.",feedback,English
+YT_0369,Abhi just office se aaya aur ye video khola.,other,Hinglish
+YT_0370,Viral hone se pehle comment kar deta hun.,other,Hinglish
+YT_0371,chk my bio for free $$ 💰,spam,English
+YT_0372,Resume template ka link de sakte ho kya?,resource_request,Hinglish
+YT_0373,पीडीएफ भेज दो भैया,resource_request,Hindi
+YT_0374,404 sleep not found,other,English
+YT_0375,Do you have a starter template repo so we don't have to set up boilerplate?,resource_request,English
+YT_0376,Ghar baithe daily ₹3000-₹5000 kamane ke liye mere Telegram @earn_daily_ind pe DM karo.,spam,Hinglish
+YT_0377,check my latest beat on my channel 🔥🔥💯,spam,English
+YT_0378,kab aayega next part bro??,question,Hinglish
+YT_0379,How do you handle token expiration when refreshing OAuth credentials?,question,English
+YT_0380,"गाना ही सुना देते भाई, कोड समझाने की क्या ज़रूरत थी इतने तेज़ म्यूजिक में।",feedback,Hindi
+YT_0381,Ye architecture diagram kaunse tool mein banaya hai?,question,Hinglish
+YT_0382,Viewing this on 2x speed as usual.,other,English
+YT_0383,Bhai aapke Discord server ka invite link dena.,resource_request,Hinglish
+YT_0384,हिंदी में इतनी एडवांस्ड कोडिंग सिखाने के लिए दिल से धन्यवाद।,appreciation,Hindi
+YT_0385,"White screen dekh ke aankhein dard karne lagti hain raat ko, dark theme use karo bhai.",feedback,Hinglish
+YT_0386,DM me on Telegram @crypto_king_signals for daily trading profits.,spam,English
+YT_0387,"Bhai mic mein thoda background noise aa raha hai, Krisp ya noise cancellation use karo.",feedback,Hinglish
+YT_0388,Coffee peete hue dekh raha hun.,other,Hinglish
+YT_0389,क्या यह प्रोजेक्ट बिगिनर्स के लिए सही है या पहले बेसिक्स सीखना ज़रूरी है?,question,Hindi
+YT_0390,bro ye eror kyu aa rha h jabki maine same to same copy paste kiya h 😭😭,question,Hinglish
+YT_0391,"आपकी मेहनत साफ दिखती है इस वीडियो में, सलाम है।",appreciation,Hindi
+YT_0392,"लाइट मोड की जगह डार्क मोड इस्तेमाल करें, आंखों पर ज़ोर पड़ता है।",feedback,Hindi
+YT_0393,Saved to my study playlist.,other,English
+YT_0394,लिंक दे दो भाई प्लीज 🙏,resource_request,Hindi
+YT_0395,अगर सोर्स कोड भी दे देते तो वीडियो बनाने का मकसद पूरा हो जाता।,resource_request,Hindi
+YT_0396,Bhai aapke tutorials dekh ke hi maine apna pehla AI agent banaya.,appreciation,Hinglish
+YT_0397,"Clean code, zero fluff, straight to the point. Respect!",appreciation,English
+YT_0398,Bhai source code ka GitHub link share kar do please!,resource_request,Hinglish
+YT_0399,2026 में कौन-कौन देख रहा है हाज़िरी लगाओ!,other,Hindi
+YT_0400,mast video h bro 🔥,appreciation,Hinglish
+YT_0401,इस वीडियो के नोट्स और पीडीएफ (PDF) कहाँ से डाउनलोड करें?,resource_request,Hindi
+YT_0402,"बैकग्राउंड म्यूजिक की आवाज़ थोड़ी कम रखिए, आपकी आवाज़ दब रही है।",feedback,Hindi
+YT_0403,First comment bro!,other,Hinglish
+YT_0404,"Bhai itna fast typing kaise karte ho, keyboard kaunsa hai?",question,Hinglish
+YT_0405,"No bakwas, seedha point pe baat—best tech channel on YouTube!",appreciation,Hinglish
+YT_0406,Please explain more slowly.,feedback,English
+YT_0407,Where can I get the SQL schema migration scripts?,resource_request,English
+YT_0408,Watching from Berlin with my morning coffee ☕,other,English
+YT_0409,डेटासेट क्लीन करने में कितना टाइम लगा आपको?,question,Hindi
+YT_0410,आपकी वजह से मेरा कॉलेज प्रोजेक्ट समय पर पूरा हो गया।,appreciation,Hindi
+YT_0411,मैंने यह वीडियो कल देखा था।,other,Hindi
+YT_0412,font bada karo bhai,feedback,Hinglish
+YT_0413,फ्री में आईपीएल और नेटफ्लिक्स देखने के लिए मेरी प्रोफाइल पर जाएं।,spam,Hindi
+YT_0414,Ye setup production mein deploy karne ke liye safe hai kya?,question,Hinglish
+YT_0415,Does this actually scale in production or only on toy datasets?,question,English
+YT_0416,"Background music mast tha bhai, bas beech-beech mein tumhari coding awaaz disturb kar rahi thi.",feedback,Hinglish
+YT_0417,free fire diamond giveaway chal rha h mere channel pe jaldi aao 🔥,spam,Hinglish
+YT_0418,"आपको बहुत जल्द 1 मिलियन सब्सक्राइबर्स मिलने चाहिए, बेहतरीन कंटेंट!",appreciation,Hindi
+YT_0419,Love how you explain the 'why' behind every architectural decision.,appreciation,English
+YT_0420,"Video mein timestamps add kar do please, revision karne mein easy rahega.",feedback,Hinglish
+YT_0421,Can you share the source code?,resource_request,English
+YT_0422,Could you share the deployment checklist PDF?,resource_request,English
+YT_0423,W tutorial 🔥🔥 no cap best dev channel,appreciation,English
+YT_0424,आपने स्क्रीन रिकॉर्डिंग के लिए कौन सा सॉफ्टवेयर इस्तेमाल किया है?,question,Hindi
+YT_0425,Any chance you can share the benchmark spreadsheet?,resource_request,English
+YT_0426,can i use sqlite instead of postgres for a small app?,question,English
+YT_0427,Underrated gem! Aapke channel ko aur reach milni chahiye.,appreciation,Hinglish
+YT_0428,"speed 0.75x pe dekhna pad rha h bhai, thoda aaram se bolo 🙏",feedback,Hinglish
+YT_0429,आपके टेलीग्राम चैनल का लिंक क्या है?,resource_request,Hindi
+YT_0430,"कमाल का प्रोजेक्ट बनाया है भाई, देखकर मजा आ गया।",appreciation,Hindi
+YT_0431,"बहुत ही शानदार ट्यूटोरियल है, सब कुछ आसानी से समझ आ गया!",appreciation,Hindi
+YT_0432,वीडियो के शुरू में ही फाइनल आउटपुट दिखा दिया करें ताकि अंदाज़ा लग जाए।,feedback,Hindi
+YT_0433,Click the link in my bio to win a brand new iPhone 16 Pro Max today!,spam,English
+YT_0434,"Background music thoda kam kar do bro, voice clear nahi aa rahi.",feedback,Hinglish
+YT_0435,ekdum kadak tutorial bro!,appreciation,Hinglish
+YT_0436,एपीआई की (API key) को सुरक्षित कैसे रखें ताकि कोई और इस्तेमाल न कर सके?,question,Hindi
+YT_0437,Your teaching style makes complex topics feel effortless.,appreciation,English
+YT_0438,bhai zoom in kr le pls kuch dikh hi nhi rha 😭,feedback,Hinglish
+YT_0439,सब फॉर सब (Sub4Sub)! आप मुझे सब्सक्राइब करो मैं तुरंत वापस करूंगा।,spam,Hindi
+YT_0440,mera channel dekho ek baar plz,spam,Hinglish
+YT_0441,08:20 pe jo function likha hai uska return type kya hoga?,question,Hinglish
+YT_0442,"डिस्क्रिप्शन वाला लिंक काम नहीं कर रहा है, नया लिंक दे दीजिए।",resource_request,Hindi
+YT_0443,bro why is my terminal throwing cors eror when i followed exact steps?? 😭,question,English
+YT_0444,Click my profile pic for free mobile recharge trick 2026!,spam,Hinglish
+YT_0445,bhai extension ka naam aur link bata do,resource_request,Hinglish
+YT_0446,😂😂😂,other,English
+YT_0447,Apni maa ki lambi umar ke liye is comment ko like karein aur mujhe subscribe karein!,spam,Hinglish
+YT_0448,Subscribe to my channel.,spam,English
+YT_0449,Why did you use async/await inside the useEffect hook here?,question,English
+YT_0450,Iska time complexity O(n log n) hoga ya O(n^2)?,question,Hinglish
+YT_0451,"मेरे लैपटॉप में यह एरर आ रहा है, इसे कैसे ठीक करूं?",question,Hindi
+YT_0452,Sub4Sub! Subscribe to me and I will sub back immediately with 3 accounts!,spam,English
+YT_0453,ज़बरदस्त वीडियो!,appreciation,Hindi
+YT_0454,plz share pdf notes,resource_request,English
+YT_0455,"Bhai thoda slowly explain karo, bahut fast pace chal raha hai.",feedback,Hinglish
+YT_0456,haha true 😂,other,Hinglish
+YT_0457,Watching this right before my technical interview—super helpful!,appreciation,English
+YT_0458,"Bhai kya zabardast explain kiya hai, dil khush ho gaya!",appreciation,Hinglish
+YT_0459,बिना किसी इन्वेस्टमेंट के पैसे कमाने का आसान तरीका मेरी प्रोफाइल में है।,spam,Hindi
+YT_0460,पटना से नमस्कार भाई।,other,Hindi
+YT_0461,The cat walking across the desk in the background stole the show.,other,English
+YT_0462,लाजवाब काम किया है भाई।,appreciation,Hindi
+YT_0463,What happens if the YouTube API quota runs out mid-sync?,question,English
+YT_0464,YouTube algorithm randomly blessed my feed with this today.,other,English
+YT_0465,Next video mein error handling aur deployment bhi cover karna please.,feedback,Hinglish
+YT_0466,यूट्यूब एल्गोरिदम आज मेहरबान हो गया।,other,Hindi
+YT_0467,"ek number content bro, keep grinding 💪",appreciation,Hinglish
+YT_0468,hostel life aur raat ki coding,other,Hinglish
+YT_0469,भाई वो चीटशीट भेज दो जो वीडियो में दिखाई थी।,resource_request,Hindi
+YT_0470,Anyone watching this at 3 AM instead of sleeping?,other,English
+YT_0471,audio sync thoda off h 10 min ke baad,feedback,Hinglish
+YT_0472,मेरे बायो में दिए गए लिंक पर क्लिक करें और मुफ्त रिचार्ज पाएं!,spam,Hindi
+YT_0473,same,other,English
+YT_0474,Finally someone who builds production-grade architecture instead of toy demos.,appreciation,English
+YT_0475,Bhai mere channel ko bhi subscribe kar do please!,spam,Hinglish
+YT_0476,Who else is procrastinating on their actual work right now?,other,English
+YT_0477,Pune se kaun-kaun dekh raha hai ye video?,other,Hinglish
+YT_0478,"Waah bhai, bina database migration chalaye table kaise banega ye toh bata do?",question,Hinglish
+YT_0479,bg music hatao yaar,feedback,Hinglish
+YT_0480,"जो प्रॉम्प्ट आपने चैटजीपीटी/जेमिनी में लिखा था, वो कमेंट में पेस्ट कर दीजिए।",resource_request,Hindi
+YT_0481,is this still relevant in 2026 or has the api changed completly???,question,English
+YT_0482,"Don't waste time here, my channel explains this in 2 minutes!",spam,English
+YT_0483,"At 04:15, where did the second parameter come from?",question,English
+YT_0484,"Bhai aapne authentication wala part thoda rush kar diya, us pe separate video banao.",feedback,Hinglish
+YT_0485,Support a struggling creator—drop a sub on my channel!,spam,English
+YT_0486,"Sub4Sub aao bhai, 100% permanent sub milega.",spam,Hinglish
+YT_0487,"Small YouTuber here! Please support my channel, I upload daily gaming videos.",spam,English
+YT_0488,"मैं एक छोटा यूट्यूबर हूं, कृपया मेरे चैनल पर जाकर एक बार वीडियो देखें।",spam,Hindi
+YT_0489,"दोस्तों मुझे भी सपोर्ट करो, मैं रोज़ वीडियो डालता हूं।",spam,Hindi
+YT_0490,ये कौन सा फ़ॉन्ट है जो आपके एडिटर में दिख रहा है?,question,Hindi
+YT_0491,Bhopal se ram ram bhai.,other,Hinglish
+YT_0492,अगले वीडियो में लाइव डिप्लॉयमेंट भी करके दिखाइएगा।,feedback,Hindi
+YT_0493,repo link??,resource_request,English
+YT_0494,Kya bina OpenAI key ke sirf local LLM se ye chal sakta hai?,question,Hinglish
+YT_0495,Check out my profile for free crypto signals and guaranteed 10x returns!,spam,English
+YT_0496,sub4sub anyone??,spam,English
+YT_0497,वायरल होने से पहले ही मैं यहाँ आ गया था।,other,Hindi
+YT_0498,Bhai jo prompt template use kiya hai wo description mein daal do.,resource_request,Hinglish
+YT_0499,"The lo-fi beat is so loud I barely heard the tutorial, great concert though!",feedback,English
+YT_0500,Share the slides please! They summarize the whole workflow really well.,resource_request,English

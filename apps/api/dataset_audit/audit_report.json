@@ -1,0 +1,243 @@
+{
+  "input_file": "C:\\Users\\vedan\\OneDrive\\Desktop\\commentflow\\apps\\api\\app\\ml\\datasets\\youtube_comments_500_dataset.csv",
+  "total_comments": 500,
+  "columns": {
+    "present": [
+      "comment_id",
+      "comment_text",
+      "intent",
+      "language"
+    ],
+    "required": [
+      "comment_id",
+      "comment_text",
+      "intent",
+      "language"
+    ],
+    "missing_required": [],
+    "optional_present": [],
+    "optional_missing": [
+      "label_source",
+      "source_type",
+      "verification_status",
+      "video_id"
+    ]
+  },
+  "validation": {
+    "flagged_row_count": 0,
+    "flag_counts": {},
+    "valid_intents": [
+      "question",
+      "resource_request",
+      "appreciation",
+      "feedback",
+      "spam",
+      "other"
+    ],
+    "valid_languages": [
+      "English",
+      "Hindi",
+      "Hinglish"
+    ]
+  },
+  "statistics": {
+    "intent_distribution": {
+      "question": {
+        "count": 88,
+        "percentage": 17.6
+      },
+      "resource_request": {
+        "count": 84,
+        "percentage": 16.8
+      },
+      "appreciation": {
+        "count": 88,
+        "percentage": 17.6
+      },
+      "feedback": {
+        "count": 80,
+        "percentage": 16.0
+      },
+      "spam": {
+        "count": 80,
+        "percentage": 16.0
+      },
+      "other": {
+        "count": 80,
+        "percentage": 16.0
+      },
+      "missing": {
+        "count": 0,
+        "percentage": 0.0
+      }
+    },
+    "language_distribution": {
+      "English": {
+        "count": 190,
+        "percentage": 38.0
+      },
+      "Hindi": {
+        "count": 136,
+        "percentage": 27.2
+      },
+      "Hinglish": {
+        "count": 174,
+        "percentage": 34.8
+      },
+      "missing": {
+        "count": 0,
+        "percentage": 0.0
+      }
+    },
+    "intent_by_language": {
+      "question": {
+        "English": {
+          "count": 34,
+          "percentage": 38.64
+        },
+        "Hindi": {
+          "count": 24,
+          "percentage": 27.27
+        },
+        "Hinglish": {
+          "count": 30,
+          "percentage": 34.09
+        },
+        "missing": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "resource_request": {
+        "English": {
+          "count": 32,
+          "percentage": 38.1
+        },
+        "Hindi": {
+          "count": 22,
+          "percentage": 26.19
+        },
+        "Hinglish": {
+          "count": 30,
+          "percentage": 35.71
+        },
+        "missing": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "appreciation": {
+        "English": {
+          "count": 34,
+          "percentage": 38.64
+        },
+        "Hindi": {
+          "count": 24,
+          "percentage": 27.27
+        },
+        "Hinglish": {
+          "count": 30,
+          "percentage": 34.09
+        },
+        "missing": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "feedback": {
+        "English": {
+          "count": 30,
+          "percentage": 37.5
+        },
+        "Hindi": {
+          "count": 22,
+          "percentage": 27.5
+        },
+        "Hinglish": {
+          "count": 28,
+          "percentage": 35.0
+        },
+        "missing": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "spam": {
+        "English": {
+          "count": 30,
+          "percentage": 37.5
+        },
+        "Hindi": {
+          "count": 22,
+          "percentage": 27.5
+        },
+        "Hinglish": {
+          "count": 28,
+          "percentage": 35.0
+        },
+        "missing": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "other": {
+        "English": {
+          "count": 30,
+          "percentage": 37.5
+        },
+        "Hindi": {
+          "count": 22,
+          "percentage": 27.5
+        },
+        "Hinglish": {
+          "count": 28,
+          "percentage": 35.0
+        },
+        "missing": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      },
+      "missing": {
+        "English": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "Hindi": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "Hinglish": {
+          "count": 0,
+          "percentage": 0.0
+        },
+        "missing": {
+          "count": 0,
+          "percentage": 0.0
+        }
+      }
+    }
+  },
+  "provenance": {
+    "source_type_distribution": {
+      "unknown": 500
+    },
+    "label_source_distribution": {
+      "unknown": 500
+    },
+    "verification_status_distribution": {
+      "unknown": 500
+    },
+    "unknown_source_count": 500
+  },
+  "duplicates": {
+    "duplicate_id_groups": 0,
+    "duplicate_id_rows": 0,
+    "exact_duplicate_groups": 0,
+    "exact_duplicate_rows": 0,
+    "normalized_duplicate_groups": 0,
+    "normalized_duplicate_rows": 0,
+    "conflicting_duplicate_groups": 0,
+    "conflicting_duplicate_rows": 0
+  }
+}

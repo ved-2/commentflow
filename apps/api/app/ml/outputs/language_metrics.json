@@ -1,0 +1,17 @@
+{
+    "English": {
+        "total_comments": 190,
+        "accuracy": 0.46842105263157896,
+        "macro_f1": 0.38786128184041385
+    },
+    "Hindi": {
+        "total_comments": 136,
+        "accuracy": 0.47058823529411764,
+        "macro_f1": 0.4031273819697505
+    },
+    "Hinglish": {
+        "total_comments": 174,
+        "accuracy": 0.46551724137931033,
+        "macro_f1": 0.400218973548693
+    }
+}

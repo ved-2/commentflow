@@ -1,0 +1,57 @@
+{
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "total_comments": 500,
+    "accuracy": 0.468,
+    "macro_f1": 0.394242306012939,
+    "classification_report": {
+        "question": {
+            "precision": 0.6384615384615384,
+            "recall": 0.9431818181818182,
+            "f1-score": 0.7614678899082569,
+            "support": 88.0
+        },
+        "resource_request": {
+            "precision": 0.7777777777777778,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.4666666666666667,
+            "support": 84.0
+        },
+        "appreciation": {
+            "precision": 0.43790849673202614,
+            "recall": 0.7613636363636364,
+            "f1-score": 0.5560165975103735,
+            "support": 88.0
+        },
+        "feedback": {
+            "precision": 0.31724137931034485,
+            "recall": 0.575,
+            "f1-score": 0.4088888888888889,
+            "support": 80.0
+        },
+        "spam": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 80.0
+        },
+        "other": {
+            "precision": 0.2777777777777778,
+            "recall": 0.125,
+            "f1-score": 0.1724137931034483,
+            "support": 80.0
+        },
+        "accuracy": 0.468,
+        "macro avg": {
+            "precision": 0.4081944950099108,
+            "recall": 0.4563131313131314,
+            "f1-score": 0.394242306012939,
+            "support": 500.0
+        },
+        "weighted avg": {
+            "precision": 0.4153108579948337,
+            "recall": 0.468,
+            "f1-score": 0.40328569890445287,
+            "support": 500.0
+        }
+    }
+}

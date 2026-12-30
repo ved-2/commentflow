@@ -1,0 +1,180 @@
+
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-dm-sans);
+  --font-mono: var(--font-ibm-plex-mono);
+  --font-heading: var(--font-space-grotesk);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+:root {
+  color-scheme: light;
+
+  --background: #fffdf5;
+  --foreground: #171717;
+
+  --card: #ffffff;
+  --card-foreground: #171717;
+
+  --popover: #ffffff;
+  --popover-foreground: #171717;
+
+  --primary: #ffd84d;
+  --primary-foreground: #171717;
+
+  --secondary: #b9e9d0;
+  --secondary-foreground: #171717;
+
+  --muted: #f0eee5;
+  --muted-foreground: #66645d;
+
+  --accent: #f5a6c8;
+  --accent-foreground: #171717;
+
+  --destructive: #e5484d;
+  --border: #171717;
+  --input: #171717;
+  --ring: #171717;
+
+  --chart-1: #ffd84d;
+  --chart-2: #b9e9d0;
+  --chart-3: #f5a6c8;
+  --chart-4: #8db8f5;
+  --chart-5: #171717;
+
+  --radius: 0.5rem;
+
+  --sidebar: #fffdf5;
+  --sidebar-foreground: #171717;
+  --sidebar-primary: #ffd84d;
+  --sidebar-primary-foreground: #171717;
+  --sidebar-accent: #b9e9d0;
+  --sidebar-accent-foreground: #171717;
+  --sidebar-border: #171717;
+  --sidebar-ring: #171717;
+
+  --cf-cream: #fffdf5;
+  --cf-yellow: #ffd84d;
+  --cf-mint: #b9e9d0;
+  --cf-pink: #f5a6c8;
+  --cf-blue: #8db8f5;
+  --cf-ink: #171717;
+  --cf-paper: #ffffff;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply font-sans;
+    background: var(--cf-cream);
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-space-grotesk);
+    letter-spacing: -0.035em;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: var(--cf-yellow);
+    color: var(--cf-ink);
+  }
+}
+
+/* CommentFlow neo-brutalist utilities */
+
+@layer utilities {
+  .cf-border {
+    border: 2px solid var(--cf-ink);
+  }
+
+  .cf-shadow {
+    box-shadow: 4px 4px 0 var(--cf-ink);
+  }
+
+  .cf-shadow-lg {
+    box-shadow: 6px 6px 0 var(--cf-ink);
+  }
+
+  .cf-shadow-hover {
+    transition: transform 150ms ease, box-shadow 150ms ease;
+  }
+
+  .cf-shadow-hover:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--cf-ink);
+  }
+
+  .cf-shadow-hover:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--cf-ink);
+  }
+
+  .cf-grid-bg {
+    background-image: radial-gradient(#17171718 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}

@@ -1,0 +1,22 @@
+comment_id,comment_text,language,intent,predicted_intent
+YT_0252,"पहले लगा था बोरिंग होगा, पर पूरा वीडियो देखने के बाद बहुत कुछ सीखने को मिला।",Hindi,appreciation,other
+YT_0129,Is pgvector faster than Pinecone for datasets under 1 million rows?,English,question,appreciation
+YT_0429,आपके टेलीग्राम चैनल का लिंक क्या है?,Hindi,resource_request,spam
+YT_0219,क्या आप इस प्रोजेक्ट का सोर्स कोड शेयर कर सकते हैं?,Hindi,resource_request,question
+YT_0405,"No bakwas, seedha point pe baat—best tech channel on YouTube!",Hinglish,appreciation,spam
+YT_0419,Love how you explain the 'why' behind every architectural decision.,English,appreciation,question
+YT_0011,नोटिफिकेशन आते ही तुरंत आ गया।,Hindi,other,appreciation
+YT_0468,hostel life aur raat ki coding,Hinglish,other,feedback
+YT_0064,इतना छोटा फॉन्ट रखा है कि दूरबीन लेकर देखना पड़ रहा है कोड।,Hindi,feedback,question
+YT_0160,The neo-brutalist UI looks so crisp and refreshing compared to generic dashboards.,English,appreciation,question
+YT_0269,भाई कोडिंग के लिए प्रैक्टिस शीट का लिंक मिल सकता है क्या?,Hindi,resource_request,question
+YT_0077,Where do you configure the webhook secret in the Google Cloud console?,English,question,resource_request
+YT_0042,ठीक है भाई।,Hindi,other,appreciation
+YT_0122,भाई इस प्रेजेंटेशन की स्लाइड्स टेलीग्राम पर डाल देना।,Hindi,resource_request,spam
+YT_0144,sheeeesh that architecture diagram is clean af,English,appreciation,question
+YT_0071,bhai next video kab aayegi is series ki??,Hinglish,question,feedback
+YT_0368,"I love your content, but you rushed through the authentication flow.",English,feedback,appreciation
+YT_0141,thx bro u r a lifesaver 🙏,English,appreciation,feedback
+YT_0484,"Bhai aapne authentication wala part thoda rush kar diya, us pe separate video banao.",Hinglish,feedback,appreciation
+YT_0060,"Content toh mast hai bhai, bas thoda audio level boost kar do.",Hinglish,feedback,appreciation
+YT_0329,Could you make a follow-up video showing how to test this with Playwright?,English,feedback,resource_request
