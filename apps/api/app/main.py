@@ -28,9 +28,7 @@ async def lifespan(app: FastAPI):
     )
 
     stop_event = asyncio.Event()
-    poll_task = None
-    if settings.AUTO_REPLY_ENABLED:
-        poll_task = asyncio.create_task(auto_reply_poll_loop(stop_event))
+    poll_task = asyncio.create_task(auto_reply_poll_loop(stop_event))
 
     yield
 
