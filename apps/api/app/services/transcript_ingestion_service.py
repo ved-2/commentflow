@@ -3,16 +3,20 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 import hashlib
 import logging
+import re
 from typing import Any
 import uuid
 
+import httpx
 from sqlalchemy import delete, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.integrations.youtube.token_service import get_valid_youtube_access_token
 from app.models.document import Document
 from app.models.document_chunk import DocumentChunk
 from app.models.knowledge_job import KnowledgeJob
 from app.models.knowledge_source import KnowledgeSource
+from app.models.oauth_credential import OAuthCredential
 from app.models.video import Video
 
 
@@ -137,6 +141,144 @@ def _fetch_transcript(
     )
 
 
+_SRT_TIME_RE = re.compile(
+    r"(\d{2}):(\d{2}):(\d{2})[,.](\d{3})\s*-->\s*(\d{2}):(\d{2}):(\d{2})[,.](\d{3})"
+)
+
+
+def _srt_timestamp_to_seconds(h: str, m: str, s: str, ms: str) -> float:
+    return int(h) * 3600 + int(m) * 60 + int(s) + int(ms) / 1000.0
+
+
+def _parse_srt_segments(srt_text: str) -> list[dict[str, Any]]:
+    segments: list[dict[str, Any]] = []
+    blocks = re.split(r"\r?\n\r?\n", srt_text.strip())
+    for block in blocks:
+        lines = [line.strip() for line in block.splitlines() if line.strip()]
+        if not lines:
+            continue
+        match = None
+        text_start = 0
+        for idx, line in enumerate(lines):
+            match = _SRT_TIME_RE.search(line)
+            if match:
+                text_start = idx + 1
+                break
+        if not match:
+            continue
+        start = _srt_timestamp_to_seconds(*match.groups()[:4])
+        end = _srt_timestamp_to_seconds(*match.groups()[4:])
+        text = " ".join(lines[text_start:]).strip()
+        if not text:
+            continue
+        segments.append(
+            {
+                "text": text,
+                "start": start,
+                "duration": max(0.0, round(end - start, 3)),
+            }
+        )
+    return segments
+
+
+async def _fetch_transcript_via_youtube_api(
+    db: AsyncSession,
+    workspace_id: uuid.UUID,
+    channel_id: uuid.UUID | None,
+    youtube_video_id: str,
+    preferred_languages: tuple[str, ...] = PREFERRED_TRANSCRIPT_LANGUAGES,
+) -> TranscriptData | None:
+    """Fetch captions via the official YouTube Data API v3 using OAuth.
+
+    Works from cloud/datacenter IPs (e.g. Render) where unofficial transcript
+    scraping is frequently blocked by YouTube.
+    """
+    if channel_id is None:
+        return None
+
+    try:
+        cred_result = await db.execute(
+            select(OAuthCredential).where(
+                OAuthCredential.workspace_id == workspace_id,
+                OAuthCredential.channel_id == channel_id,
+                OAuthCredential.provider == "youtube",
+            )
+        )
+        credential = cred_result.scalar_one_or_none()
+        if credential is None:
+            return None
+
+        access_token = await get_valid_youtube_access_token(db, credential)
+        headers = {"Authorization": f"Bearer {access_token}"}
+
+        async with httpx.AsyncClient(timeout=20.0) as client:
+            list_resp = await client.get(
+                "https://www.googleapis.com/youtube/v3/captions",
+                params={"part": "snippet", "videoId": youtube_video_id},
+                headers=headers,
+            )
+            if list_resp.status_code != 200:
+                logger.info(
+                    "YouTube Captions API list returned %s for %s",
+                    list_resp.status_code,
+                    youtube_video_id,
+                )
+                return None
+
+            items = list_resp.json().get("items") or []
+            if not items:
+                return None
+
+            selected = None
+            for lang in preferred_languages:
+                for item in items:
+                    item_lang = (item.get("snippet") or {}).get("language", "")
+                    if item_lang.lower().startswith(lang.lower()):
+                        selected = item
+                        break
+                if selected is not None:
+                    break
+            if selected is None:
+                selected = items[0]
+
+            caption_id = selected.get("id")
+            language = (selected.get("snippet") or {}).get("language")
+            if not caption_id:
+                return None
+
+            dl_resp = await client.get(
+                f"https://www.googleapis.com/youtube/v3/captions/{caption_id}",
+                params={"tfmt": "srt"},
+                headers=headers,
+            )
+            if dl_resp.status_code != 200:
+                logger.info(
+                    "YouTube Captions API download returned %s for %s",
+                    dl_resp.status_code,
+                    youtube_video_id,
+                )
+                return None
+
+            segments = _parse_srt_segments(dl_resp.text)
+            if not segments:
+                return None
+
+            logger.info(
+                "Fetched %d transcript segments via official YouTube Captions API for %s (%s)",
+                len(segments),
+                youtube_video_id,
+                language,
+            )
+            return TranscriptData(language=language, segments=segments)
+    except Exception as exc:
+        logger.info(
+            "Official YouTube Captions API unavailable for %s, falling back: %s",
+            youtube_video_id,
+            exc,
+        )
+        return None
+
+
 async def fetch_video_transcript(video_id: str) -> TranscriptData:
     return await asyncio.to_thread(_fetch_transcript, video_id)
 
@@ -237,7 +379,14 @@ async def ingest_video_transcript(
     await db.flush()
 
     try:
-        transcript = await fetch_video_transcript(video.youtube_video_id)
+        transcript = await _fetch_transcript_via_youtube_api(
+            db,
+            workspace_id,
+            getattr(video, "channel_id", None),
+            video.youtube_video_id,
+        )
+        if transcript is None:
+            transcript = await fetch_video_transcript(video.youtube_video_id)
     except TranscriptDisabledError as exc:
         _mark_failed(
             source,
