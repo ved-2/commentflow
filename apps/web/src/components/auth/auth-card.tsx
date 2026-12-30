@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { ArrowLeft, Play } from "lucide-react";
 
+import { API_BASE_URL } from "@/lib/api-client";
+
 type AuthCardProps = {
   mode: "login" | "signup";
 };
@@ -40,7 +42,7 @@ export function AuthCard({ mode }: AuthCardProps) {
       </div>
 
       <a
-        href="http://localhost:8000/api/v1/auth/google/login"
+        href={`${API_BASE_URL}/auth/google/login`}
         className="mt-7 flex h-11 w-full items-center justify-center gap-2.5 rounded-full bg-zinc-950 px-5 text-sm font-semibold text-white transition-colors hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200"
       >
         <svg viewBox="0 0 48 48" className="h-4 w-4 shrink-0" aria-hidden="true">
